@@ -292,5 +292,25 @@
     "queued_at": "2026-11-30T07:15:10.791547+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "301126500200",
+    "title": "Consultant (Engg.)/PU/ICF",
+    "url": "https://www.naukri.com/job-listings-consultant-engg-pu-icf-integral-coach-factory-chennai-1-to-6-years-301126500200",
+    "source": "naukri",
+    "company": "Integral Coach Factory",
+    "location": "Chennai",
+    "queued_at": "2026-11-30T09:15:09.262634+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "301126018560",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-finstreet-education-pune-1-to-2-years-301126018560",
+    "source": "naukri",
+    "company": "Finstreet Education",
+    "location": "Pune(Nal Stop)",
+    "queued_at": "2026-11-30T09:15:09.262634+00:00",
+    "status": "queued"
   }
 ]
