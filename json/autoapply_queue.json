@@ -269,7 +269,7 @@
     "location": "Pune(Pune Station)",
     "queued_at": "2026-11-30T17:15:13.336845+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "031126022495",
@@ -280,6 +280,6 @@
     "location": "Hybrid - Pune",
     "queued_at": "2026-11-30T17:15:13.336845+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
