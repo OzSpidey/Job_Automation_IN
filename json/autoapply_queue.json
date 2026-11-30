@@ -1,5 +1,27 @@
 [
   {
+    "job_id": "271126012849",
+    "title": "Software Development Engineer",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-infibeam-avenues-ial-bengaluru-0-to-4-years-271126012849",
+    "source": "naukri",
+    "company": "AvenuesAI",
+    "location": "Bengaluru",
+    "queued_at": "2026-11-30T13:15:31.570834+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "281126008664",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-gurugram-0-to-1-years-281126008664",
+    "source": "naukri",
+    "company": "Nxtwave Disruptive Technologies",
+    "location": "Gurugram",
+    "queued_at": "2026-11-30T13:15:31.570834+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -259,27 +281,5 @@
     "level": "Early",
     "queued_at": "2026-11-27T17:01:19.948408+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "271126012849",
-    "title": "Software Development Engineer",
-    "url": "https://www.naukri.com/job-listings-software-development-engineer-infibeam-avenues-ial-bengaluru-0-to-4-years-271126012849",
-    "source": "naukri",
-    "company": "AvenuesAI",
-    "location": "Bengaluru",
-    "queued_at": "2026-11-30T13:15:31.570834+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "281126008664",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-gurugram-0-to-1-years-281126008664",
-    "source": "naukri",
-    "company": "Nxtwave Disruptive Technologies",
-    "location": "Gurugram",
-    "queued_at": "2026-11-30T13:15:31.570834+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
