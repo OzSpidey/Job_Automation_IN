@@ -12253,5 +12253,27 @@
     "queued_at": "2026-11-30T15:15:08.314546+00:00",
     "status": "applied",
     "applied_at": "2026-11-30T15:19:37.879298+00:00"
+  },
+  {
+    "job_id": "061126000217",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-info-edge-ahmedabad-0-to-5-years-061126000217",
+    "source": "naukri",
+    "company": "Info Edge",
+    "location": "Ahmedabad",
+    "queued_at": "2026-11-30T17:15:13.336845+00:00",
+    "status": "applied",
+    "applied_at": "2026-11-30T17:17:37.783297+00:00"
+  },
+  {
+    "job_id": "051126935330",
+    "title": "JAVA+NodeJS+Angular Developer",
+    "url": "https://www.naukri.com/job-listings-java-nodejs-angular-developer-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-1-to-2-years-051126935330",
+    "source": "naukri",
+    "company": "Motorola Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-11-30T17:15:13.336845+00:00",
+    "status": "applied",
+    "applied_at": "2026-11-30T17:19:43.901058+00:00"
   }
 ]
