@@ -261,28 +261,6 @@
     "status": "queued"
   },
   {
-    "job_id": "301126002979",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-agiliad-pune-1-to-2-years-301126002979",
-    "source": "naukri",
-    "company": "Agiliad",
-    "location": "Pune(Pune Station)",
-    "queued_at": "2026-11-30T05:14:58.028153+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "060726006326",
-    "title": "Quality Engineer - Hardgoods(Third Party Payroll)",
-    "url": "https://www.naukri.com/job-listings-quality-engineer-hardgoods-third-party-payroll-intertek-vapi-0-to-1-years-060726006326",
-    "source": "naukri",
-    "company": "Intertek",
-    "location": "Vapi",
-    "queued_at": "2026-11-30T05:14:58.028153+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "281126008664",
     "title": "Software Engineer",
     "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-gurugram-0-to-1-years-281126008664",
@@ -291,17 +269,7 @@
     "location": "Gurugram",
     "queued_at": "2026-11-30T07:15:10.791547+00:00",
     "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "301126500200",
-    "title": "Consultant (Engg.)/PU/ICF",
-    "url": "https://www.naukri.com/job-listings-consultant-engg-pu-icf-integral-coach-factory-chennai-1-to-6-years-301126500200",
-    "source": "naukri",
-    "company": "Integral Coach Factory",
-    "location": "Chennai",
-    "queued_at": "2026-11-30T09:15:09.262634+00:00",
-    "status": "queued"
+    "attempts": 2
   },
   {
     "job_id": "301126018560",
@@ -311,6 +279,7 @@
     "company": "Finstreet Education",
     "location": "Pune(Nal Stop)",
     "queued_at": "2026-11-30T09:15:09.262634+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
