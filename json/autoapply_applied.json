@@ -12176,5 +12176,38 @@
     "queued_at": "2026-11-30T07:15:10.791547+00:00",
     "status": "applied",
     "applied_at": "2026-11-30T07:16:55.633899+00:00"
+  },
+  {
+    "job_id": "301126019804",
+    "title": "Backend Server developer - CDOT - Delhi",
+    "url": "https://www.naukri.com/job-listings-backend-server-developer-cdot-delhi-national-institute-for-smart-government-nisg-new-delhi-1-to-5-years-301126019804",
+    "source": "naukri",
+    "company": "National Institute for Smart Government (NISG)",
+    "location": "New Delhi",
+    "queued_at": "2026-11-30T11:15:16.249824+00:00",
+    "status": "applied",
+    "applied_at": "2026-11-30T11:16:47.905057+00:00"
+  },
+  {
+    "job_id": "301126022425",
+    "title": "Walk-in || Python developer-video effects & Generation",
+    "url": "https://www.naukri.com/job-listings-python-developer-video-effects-generation-ezo-technologies-navi-mumbai-1-to-5-years-301126022425",
+    "source": "naukri",
+    "company": "EZO Technologies",
+    "location": "",
+    "queued_at": "2026-11-30T11:15:16.249824+00:00",
+    "status": "applied",
+    "applied_at": "2026-11-30T11:17:06.365159+00:00"
+  },
+  {
+    "job_id": "031126026826",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-info-edge-ahmedabad-0-to-5-years-031126026826",
+    "source": "naukri",
+    "company": "Info Edge",
+    "location": "Ahmedabad",
+    "queued_at": "2026-11-30T11:15:16.249824+00:00",
+    "status": "applied",
+    "applied_at": "2026-11-30T11:18:05.129041+00:00"
   }
 ]
