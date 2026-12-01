@@ -259,5 +259,35 @@
     "level": "Early",
     "queued_at": "2026-11-27T17:01:19.948408+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "011226021598",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-novel-office-bengaluru-0-to-1-years-011226021598",
+    "source": "naukri",
+    "company": "Novel Office",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-01T09:15:02.956405+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226018619",
+    "title": "Google Test / C++ Unit Testing Engineer",
+    "url": "https://www.naukri.com/job-listings-google-test-c-unit-testing-engineer-people-tech-technology-hyderabad-1-to-5-years-011226018619",
+    "source": "naukri",
+    "company": "People Tech Technology",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-01T09:15:02.956405+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226021745",
+    "title": "Engineer ( Fresher )",
+    "url": "https://www.naukri.com/job-listings-engineer-fresher-perfect-test-house-guwahati-patna-hyderabad-1-to-5-years-011226021745",
+    "source": "naukri",
+    "company": "Perfect Test House",
+    "location": "Guwahati, Patna, Hyderabad",
+    "queued_at": "2026-12-01T09:15:02.956405+00:00",
+    "status": "queued"
   }
 ]
