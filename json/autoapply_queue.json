@@ -281,5 +281,125 @@
     "level": "Early",
     "queued_at": "2026-11-27T17:01:19.948408+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "011226500646",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500646",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226500645",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500645",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226500647",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500647",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501306",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-mps-info-services-kolkata-1-to-2-years-011226501306",
+    "source": "naukri",
+    "company": "MPS Info Services",
+    "location": "Kolkata",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226026274",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-newgen-pune-1-to-3-years-011226026274",
+    "source": "naukri",
+    "company": "Newgen",
+    "location": "Pune(Chakan)",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "050126008955",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-plasma-softech-noida-0-to-3-years-050126008955",
+    "source": "naukri",
+    "company": "Plasma Softech",
+    "location": "Noida(B Block Sector 6)",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501166",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-sevvel-healthcare-management-pvt-ltd-chennai-1-to-4-years-011226501166",
+    "source": "naukri",
+    "company": "Sevvel Healthcare Management",
+    "location": "Chennai",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501501",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-hi-mak-pvt-ltd-ahmedabad-0-to-5-years-011226501501",
+    "source": "naukri",
+    "company": "Hi-Mak",
+    "location": "Ahmedabad",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501860",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-mufg-pension-market-services-mumbai-0-to-3-years-011226501860",
+    "source": "naukri",
+    "company": "Mufg Pension & Market Services",
+    "location": "Mumbai",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501677",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-pune-0-to-3-years-011226501677",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Pune",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501676",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-chandigarh-0-to-3-years-011226501676",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Chandigarh",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501392",
+    "title": "Performance Test Engineer",
+    "url": "https://www.naukri.com/job-listings-performance-test-engineer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226501392",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "queued"
   }
 ]
