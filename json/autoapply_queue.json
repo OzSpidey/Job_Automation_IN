@@ -270,28 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "011226026274",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-newgen-pune-1-to-3-years-011226026274",
-    "source": "naukri",
-    "company": "Newgen",
-    "location": "Pune(Chakan)",
-    "queued_at": "2026-12-01T17:15:04.144789+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "011226018619",
-    "title": "Google Test / C++ Unit Testing Engineer",
-    "url": "https://www.naukri.com/job-listings-google-test-c-unit-testing-engineer-people-tech-technology-hyderabad-1-to-5-years-011226018619",
-    "source": "naukri",
-    "company": "People Tech Technology",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-01T17:15:04.144789+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "011226034199",
     "title": "Software Engineer",
     "url": "https://www.naukri.com/job-listings-software-engineer-surender-singh-navi-mumbai-pune-mumbai-all-areas-0-to-1-years-011226034199",
@@ -300,7 +278,7 @@
     "location": "Navi Mumbai, Pune, Mumbai (All Areas)",
     "queued_at": "2026-12-01T19:15:05.622704+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "021226000234",
@@ -310,6 +288,7 @@
     "company": "VeeGlow Industries Pvt Ltd",
     "location": "Ahmedabad(Vasna)",
     "queued_at": "2026-12-01T21:15:03.385070+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
