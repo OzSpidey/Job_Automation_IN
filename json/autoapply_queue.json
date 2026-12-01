@@ -259,16 +259,5 @@
     "level": "Early",
     "queued_at": "2026-11-27T17:01:19.948408+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "011226026274",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-newgen-pune-1-to-3-years-011226026274",
-    "source": "naukri",
-    "company": "Newgen",
-    "location": "Pune(Chakan)",
-    "queued_at": "2026-12-01T11:15:03.084915+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
