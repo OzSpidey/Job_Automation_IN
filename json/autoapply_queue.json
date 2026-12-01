@@ -259,35 +259,5 @@
     "level": "Early",
     "queued_at": "2026-11-27T17:01:19.948408+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "011226014690",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-ample-softech-system-nagpur-pune-mumbai-all-areas-0-to-4-years-011226014690",
-    "source": "naukri",
-    "company": "Ample Softech System",
-    "location": "Nagpur, Pune, Mumbai (All Areas)",
-    "queued_at": "2026-12-01T07:14:59.319010+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "011226015895",
-    "title": "Analyst - Deals Desk (Metals & Minerals)",
-    "url": "https://www.naukri.com/job-listings-analyst-deals-desk-metals-minerals-trafigura-mumbai-0-to-5-years-011226015895",
-    "source": "naukri",
-    "company": "Trafigura",
-    "location": "Mumbai",
-    "queued_at": "2026-12-01T07:14:59.319010+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "011226015892",
-    "title": "Analyst - Deals Desk",
-    "url": "https://www.naukri.com/job-listings-analyst-deals-desk-trafigura-mumbai-0-to-5-years-011226015892",
-    "source": "naukri",
-    "company": "Trafigura",
-    "location": "Mumbai",
-    "queued_at": "2026-12-01T07:14:59.319010+00:00",
-    "status": "queued"
   }
 ]
