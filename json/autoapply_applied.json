@@ -12352,5 +12352,38 @@
     "queued_at": "2026-12-01T13:15:32.884607+00:00",
     "status": "applied",
     "applied_at": "2026-12-01T13:21:21.800926+00:00"
+  },
+  {
+    "job_id": "011226032736",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-recruito-bengaluru-0-to-4-years-011226032736",
+    "source": "naukri",
+    "company": "Recruito",
+    "location": "Remote",
+    "queued_at": "2026-12-01T17:15:04.144789+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-01T17:16:13.049930+00:00"
+  },
+  {
+    "job_id": "011226033599",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-void-vertex-bengaluru-0-to-1-years-011226033599",
+    "source": "naukri",
+    "company": "Void Vertex",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-01T17:15:04.144789+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-01T17:16:22.617014+00:00"
+  },
+  {
+    "job_id": "011226032834",
+    "title": "Software Development Engineer",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-recruito-pune-0-to-2-years-011226032834",
+    "source": "naukri",
+    "company": "Recruito",
+    "location": "Remote",
+    "queued_at": "2026-12-01T17:15:04.144789+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-01T17:16:32.323347+00:00"
   }
 ]
