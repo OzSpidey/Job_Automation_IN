@@ -292,5 +292,125 @@
     "queued_at": "2026-12-01T11:15:03.084915+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "011226501968",
+    "title": "Software Development Engineer",
+    "url": "https://www.naukri.com/job-listings-software-development-engineer-pinsec-ai-chennai-1-to-2-years-011226501968",
+    "source": "naukri",
+    "company": "Pinsec Ai",
+    "location": "Chennai",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226502270",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226502270",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226503332",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-ernst-young-hyderabad-0-to-1-years-011226503332",
+    "source": "naukri",
+    "company": "EY",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226500646",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500646",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226500645",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500645",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226500647",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-5-years-011226500647",
+    "source": "naukri",
+    "company": "Barclays",
+    "location": "Pune",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501306",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-mps-info-services-kolkata-1-to-2-years-011226501306",
+    "source": "naukri",
+    "company": "MPS Info Services",
+    "location": "Kolkata",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501166",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-sevvel-healthcare-management-pvt-ltd-chennai-1-to-4-years-011226501166",
+    "source": "naukri",
+    "company": "Sevvel Healthcare Management",
+    "location": "Chennai",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501860",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-mufg-pension-market-services-mumbai-0-to-3-years-011226501860",
+    "source": "naukri",
+    "company": "Mufg Pension & Market Services",
+    "location": "Mumbai",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501677",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-pune-0-to-3-years-011226501677",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Pune",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226501392",
+    "title": "Performance Test Engineer",
+    "url": "https://www.naukri.com/job-listings-performance-test-engineer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226501392",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "011226910745",
+    "title": "C++ developer",
+    "url": "https://www.naukri.com/job-listings-c-developer-capgemini-technology-services-india-limited-chennai-1-to-5-years-011226910745",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Chennai",
+    "queued_at": "2026-12-01T13:15:32.884607+00:00",
+    "status": "queued"
   }
 ]
