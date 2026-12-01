@@ -12330,5 +12330,16 @@
     "queued_at": "2026-12-01T09:15:02.956405+00:00",
     "status": "applied",
     "applied_at": "2026-12-01T09:15:51.168154+00:00"
+  },
+  {
+    "job_id": "050126008955",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-plasma-softech-noida-0-to-3-years-050126008955",
+    "source": "naukri",
+    "company": "Plasma Softech",
+    "location": "Noida(B Block Sector 6)",
+    "queued_at": "2026-12-01T11:15:03.084915+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-01T11:16:43.755643+00:00"
   }
 ]
