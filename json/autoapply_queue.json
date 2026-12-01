@@ -301,5 +301,15 @@
     "queued_at": "2026-12-01T19:15:05.622704+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "021226000234",
+    "title": "Engineer Trainee Diploma / B.Tech in Plastic Technology from CIPET.",
+    "url": "https://www.naukri.com/job-listings-engineer-trainee-diploma-b-tech-in-plastic-technology-from-cipet-vinayaka-tomar-ahmedabad-0-to-2-years-021226000234",
+    "source": "naukri",
+    "company": "VeeGlow Industries Pvt Ltd",
+    "location": "Ahmedabad(Vasna)",
+    "queued_at": "2026-12-01T21:15:03.385070+00:00",
+    "status": "queued"
   }
 ]
