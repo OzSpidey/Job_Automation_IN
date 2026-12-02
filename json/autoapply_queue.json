@@ -278,7 +278,7 @@
     "location": "New Delhi",
     "queued_at": "2026-12-02T13:15:17.801569+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "251126021928",
@@ -289,7 +289,7 @@
     "location": "Hybrid - Dehradun",
     "queued_at": "2026-12-02T13:15:17.801569+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "021226016376",
@@ -300,6 +300,6 @@
     "location": "Hybrid - Bengaluru",
     "queued_at": "2026-12-02T13:15:17.801569+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
