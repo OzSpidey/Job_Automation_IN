@@ -270,28 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "021226012428",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-ashapura-group-bhuj-0-to-4-years-021226012428",
-    "source": "naukri",
-    "company": "Ashapura Group",
-    "location": "Bhuj",
-    "queued_at": "2026-12-02T05:15:09.830703+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "021226000234",
-    "title": "Engineer Trainee Diploma / B.Tech in Plastic Technology from CIPET.",
-    "url": "https://www.naukri.com/job-listings-engineer-trainee-diploma-b-tech-in-plastic-technology-from-cipet-vinayaka-tomar-ahmedabad-0-to-2-years-021226000234",
-    "source": "naukri",
-    "company": "VeeGlow Industries Pvt Ltd",
-    "location": "Ahmedabad(Vasna)",
-    "queued_at": "2026-12-02T05:15:09.830703+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "021226016376",
     "title": "Python Developer (LLM+RAG)",
     "url": "https://www.naukri.com/job-listings-python-developer-llm-rag-bounteous-bengaluru-1-to-3-years-021226016376",
@@ -300,7 +278,7 @@
     "location": "Hybrid - Bengaluru",
     "queued_at": "2026-12-02T07:15:04.439064+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "021226016002",
@@ -311,7 +289,7 @@
     "location": "Navi Mumbai",
     "queued_at": "2026-12-02T07:15:04.439064+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "021226018625",
@@ -321,16 +299,7 @@
     "company": "Unicorn Denmart",
     "location": "New Delhi(Rajendra Place)",
     "queued_at": "2026-12-02T09:19:35.768925+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226912139",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-ford-motor-private-limited-chennai-1-to-6-years-021226912139",
-    "source": "naukri",
-    "company": "Ford Business Solutions",
-    "location": "Chennai",
-    "queued_at": "2026-12-02T09:19:35.768925+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
