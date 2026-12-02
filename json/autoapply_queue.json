@@ -1,38 +1,5 @@
 [
   {
-    "job_id": "021226016376",
-    "title": "Python Developer (LLM+RAG)",
-    "url": "https://www.naukri.com/job-listings-python-developer-llm-rag-bounteous-bengaluru-1-to-3-years-021226016376",
-    "source": "naukri",
-    "company": "Bounteous",
-    "location": "Hybrid - Bengaluru",
-    "queued_at": "2026-12-02T07:15:04.439064+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "021226016002",
-    "title": "FRM Analsyt",
-    "url": "https://www.naukri.com/job-listings-frm-analsyt-suryoday-small-finance-bank-navi-mumbai-0-to-1-years-021226016002",
-    "source": "naukri",
-    "company": "Suryoday Small Finance Bank",
-    "location": "Navi Mumbai",
-    "queued_at": "2026-12-02T07:15:04.439064+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "021226018625",
-    "title": "ORC Engineer",
-    "url": "https://www.naukri.com/job-listings-orc-engineer-unicorn-denmart-new-delhi-0-to-6-years-021226018625",
-    "source": "naukri",
-    "company": "Unicorn Denmart",
-    "location": "New Delhi(Rajendra Place)",
-    "queued_at": "2026-12-02T09:19:35.768925+00:00",
-    "status": "queued",
-    "attempts": 1
-  },
-  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -303,123 +270,14 @@
     "status": "queued"
   },
   {
-    "job_id": "021226500655",
-    "title": "Graduate / Jr Software Engineer",
-    "url": "https://www.naukri.com/job-listings-graduate-jr-software-engineer-virtualware-innovations-hyderabad-bengaluru-0-to-2-years-021226500655",
+    "job_id": "021226018625",
+    "title": "ORC Engineer",
+    "url": "https://www.naukri.com/job-listings-orc-engineer-unicorn-denmart-new-delhi-0-to-6-years-021226018625",
     "source": "naukri",
-    "company": "Virtualware Innovations",
-    "location": "Hyderabad, Bengaluru",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501242",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-machinemaze-integration-services-bengaluru-1-to-3-years-021226501242",
-    "source": "naukri",
-    "company": "Machinemaze Integration Services",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226500722",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-secure-application-chennai-bengaluru-1-to-5-years-021226500722",
-    "source": "naukri",
-    "company": "Secure Application",
-    "location": "Chennai, Bengaluru",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501100",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-silicon-stack-pune-1-to-3-years-021226501100",
-    "source": "naukri",
-    "company": "Silicon Stack",
-    "location": "Pune",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226500884",
-    "title": "Software System Design Engineer",
-    "url": "https://www.naukri.com/job-listings-software-system-design-engineer-advanced-micro-devices-inc-hyderabad-1-to-4-years-021226500884",
-    "source": "naukri",
-    "company": "Advanced Micro Devices (AMD)",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226502305",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-slv-developers-bengaluru-1-to-2-years-021226502305",
-    "source": "naukri",
-    "company": "SLV Developers",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226502301",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-a-s-software-services-noida-0-to-5-years-021226502301",
-    "source": "naukri",
-    "company": "A S Software Services",
-    "location": "Noida",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501346",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-noida-1-to-5-years-021226501346",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Noida",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501297",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-021226501297",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501212",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-021226501212",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226501154",
-    "title": "Drone Developer",
-    "url": "https://www.naukri.com/job-listings-drone-developer-indian-robotics-solution-pvt-ltd-noida-0-to-2-years-021226501154",
-    "source": "naukri",
-    "company": "Indian Robotics Solution",
-    "location": "Noida",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226912139",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-ford-motor-private-limited-chennai-1-to-6-years-021226912139",
-    "source": "naukri",
-    "company": "Ford Business Solutions",
-    "location": "Chennai",
-    "queued_at": "2026-12-02T11:15:03.145293+00:00",
-    "status": "queued"
+    "company": "Unicorn Denmart",
+    "location": "New Delhi(Rajendra Place)",
+    "queued_at": "2026-12-02T09:19:35.768925+00:00",
+    "status": "queued",
+    "attempts": 2
   }
 ]
