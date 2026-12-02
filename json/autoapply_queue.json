@@ -312,5 +312,25 @@
     "queued_at": "2026-12-02T07:15:04.439064+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "021226018625",
+    "title": "ORC Engineer",
+    "url": "https://www.naukri.com/job-listings-orc-engineer-unicorn-denmart-new-delhi-0-to-6-years-021226018625",
+    "source": "naukri",
+    "company": "Unicorn Denmart",
+    "location": "New Delhi(Rajendra Place)",
+    "queued_at": "2026-12-02T09:19:35.768925+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "021226912139",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-ford-motor-private-limited-chennai-1-to-6-years-021226912139",
+    "source": "naukri",
+    "company": "Ford Business Solutions",
+    "location": "Chennai",
+    "queued_at": "2026-12-02T09:19:35.768925+00:00",
+    "status": "queued"
   }
 ]
