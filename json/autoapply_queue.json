@@ -290,5 +290,45 @@
     "queued_at": "2026-12-02T05:15:09.830703+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "021226016376",
+    "title": "Python Developer (LLM+RAG)",
+    "url": "https://www.naukri.com/job-listings-python-developer-llm-rag-bounteous-bengaluru-1-to-3-years-021226016376",
+    "source": "naukri",
+    "company": "Bounteous",
+    "location": "Hybrid - Bengaluru",
+    "queued_at": "2026-12-02T07:15:04.439064+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "021226014426",
+    "title": "PSE Engineer LEAP PSE",
+    "url": "https://www.naukri.com/job-listings-pse-engineer-leap-pse-quest-global-hyderabad-bengaluru-1-to-6-years-021226014426",
+    "source": "naukri",
+    "company": "Quest Global",
+    "location": "Hyderabad, Bengaluru",
+    "queued_at": "2026-12-02T07:15:04.439064+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "021226016002",
+    "title": "FRM Analsyt",
+    "url": "https://www.naukri.com/job-listings-frm-analsyt-suryoday-small-finance-bank-navi-mumbai-0-to-1-years-021226016002",
+    "source": "naukri",
+    "company": "Suryoday Small Finance Bank",
+    "location": "Navi Mumbai",
+    "queued_at": "2026-12-02T07:15:04.439064+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "021226912139",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-ford-motor-private-limited-chennai-1-to-6-years-021226912139",
+    "source": "naukri",
+    "company": "Ford Business Solutions",
+    "location": "Chennai",
+    "queued_at": "2026-12-02T07:15:04.439064+00:00",
+    "status": "queued"
   }
 ]
