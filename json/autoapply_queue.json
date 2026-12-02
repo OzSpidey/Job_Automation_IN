@@ -277,17 +277,8 @@
     "company": "Ashapura Group",
     "location": "Bhuj",
     "queued_at": "2026-12-02T05:15:09.830703+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "021226912105",
-    "title": "US Measurement & Tracking Analyst",
-    "url": "https://www.naukri.com/job-listings-us-measurement-tracking-analyst-capgemini-technology-services-india-limited-navi-mumbai-0-to-3-years-021226912105",
-    "source": "naukri",
-    "company": "Capgemini",
-    "location": "Navi Mumbai",
-    "queued_at": "2026-12-02T05:15:09.830703+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "021226000234",
@@ -297,6 +288,7 @@
     "company": "VeeGlow Industries Pvt Ltd",
     "location": "Ahmedabad(Vasna)",
     "queued_at": "2026-12-02T05:15:09.830703+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
