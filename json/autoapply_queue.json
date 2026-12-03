@@ -279,5 +279,15 @@
     "queued_at": "2026-12-03T05:14:59.651618+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "031226019948",
+    "title": "Trainee - Operator / Enigneer",
+    "url": "https://www.naukri.com/job-listings-trainee-operator-enigneer-cn-water-indore-baddi-bengaluru-0-to-2-years-031226019948",
+    "source": "naukri",
+    "company": "CN Water",
+    "location": "Indore, Baddi, Bengaluru",
+    "queued_at": "2026-12-03T07:15:16.472797+00:00",
+    "status": "queued"
   }
 ]
