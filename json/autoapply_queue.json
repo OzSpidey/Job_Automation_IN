@@ -270,17 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "031226010947",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-031226010947",
-    "source": "naukri",
-    "company": "TresVista",
-    "location": "Pune",
-    "queued_at": "2026-12-03T11:15:13.476965+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "031226035978",
     "title": "Software Engineer",
     "url": "https://www.naukri.com/job-listings-software-engineer-durvah-bengaluru-0-to-1-years-031226035978",
@@ -289,7 +278,7 @@
     "location": "Bengaluru",
     "queued_at": "2026-12-03T13:15:40.603621+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "031226043049",
@@ -300,7 +289,7 @@
     "location": "Remote",
     "queued_at": "2026-12-03T13:15:40.603621+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "031226039335",
@@ -311,6 +300,6 @@
     "location": "Pune",
     "queued_at": "2026-12-03T13:15:40.603621+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
