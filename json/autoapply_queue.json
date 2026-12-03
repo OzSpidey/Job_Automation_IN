@@ -290,5 +290,235 @@
     "queued_at": "2026-12-03T11:15:13.476965+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "031226035978",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-durvah-bengaluru-0-to-1-years-031226035978",
+    "source": "naukri",
+    "company": "DURVAH",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226504497",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-gove-enterprises-tirunelveli-0-to-2-years-031226504497",
+    "source": "naukri",
+    "company": "Gove Enterprises",
+    "location": "Tirunelveli",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226503357",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-secure-application-chennai-1-to-5-years-031226503357",
+    "source": "naukri",
+    "company": "Secure Application",
+    "location": "Chennai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226504143",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-oramate-technology-chennai-0-to-2-years-031226504143",
+    "source": "naukri",
+    "company": "Oramate Technology",
+    "location": "Chennai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226933646",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-shashwath-solution-pune-1-to-3-years-031226933646",
+    "source": "naukri",
+    "company": "Shashwath Solution",
+    "location": "Pune",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226504550",
+    "title": "WS Engineer",
+    "url": "https://www.naukri.com/job-listings-ws-engineer-quadrasystems-net-coimbatore-0-to-3-years-031226504550",
+    "source": "naukri",
+    "company": "Quadrasystems.net",
+    "location": "Coimbatore",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226504174",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-afresh-study-abroad-thiruvananthapuram-1-to-4-years-031226504174",
+    "source": "naukri",
+    "company": "Afresh Study Abroad",
+    "location": "Thiruvananthapuram",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226035391",
+    "title": "Technical Support Engineer - Freshers",
+    "url": "https://www.naukri.com/job-listings-technical-support-engineer-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-031226035391",
+    "source": "naukri",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "location": "Chennai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226034525",
+    "title": "L1 Support Engineer - Freshers",
+    "url": "https://www.naukri.com/job-listings-l1-support-engineer-freshers-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-031226034525",
+    "source": "naukri",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "location": "Chennai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226033074",
+    "title": "System Engineer - Fresher",
+    "url": "https://www.naukri.com/job-listings-system-engineer-fresher-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-031226033074",
+    "source": "naukri",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "location": "Chennai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226043049",
+    "title": "Trader Partnerships & Diligence Associate",
+    "url": "https://www.naukri.com/job-listings-trader-partnerships-diligence-associate-revat-crypto-fund-pune-1-to-2-years-031226043049",
+    "source": "naukri",
+    "company": "REVAT CRYPTO FUND",
+    "location": "Remote",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226037640",
+    "title": "Senior Firmware Engineer",
+    "url": "https://www.naukri.com/job-listings-senior-firmware-engineer-variate-solar-pune-1-to-3-years-031226037640",
+    "source": "naukri",
+    "company": "Variate Solar",
+    "location": "Pune(Narhe)",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226039335",
+    "title": "Physical Testing and Validation Engineer",
+    "url": "https://www.naukri.com/job-listings-physical-testing-and-validation-engineer-naukri-e-hire-campaign-pune-1-to-6-years-031226039335",
+    "source": "naukri",
+    "company": "SACHA Engineering",
+    "location": "Pune",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500177",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500177",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500214",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500214",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226503039",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-nibble-software-technologies-pvt-ltd-new-delhi-1-to-3-years-031226503039",
+    "source": "naukri",
+    "company": "Nibble Software Technologies",
+    "location": "New Delhi",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500695",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-accufy-hyderabad-0-to-4-years-031226500695",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226502382",
+    "title": "Full - stack developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-superwise-mumbai-0-to-1-years-031226502382",
+    "source": "naukri",
+    "company": "Superwise Construction Management Software",
+    "location": "Mumbai",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226931410",
+    "title": "Full stack developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-shashwath-solution-noida-1-to-2-years-031226931410",
+    "source": "naukri",
+    "company": "Shashwath Solution",
+    "location": "Noida",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226502674",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-irs-technologies-nagpur-1-to-4-years-031226502674",
+    "source": "naukri",
+    "company": "IRS Technologies",
+    "location": "Nagpur",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500723",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-accufy-hyderabad-0-to-2-years-031226500723",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500761",
+    "title": "Software Developer - C#",
+    "url": "https://www.naukri.com/job-listings-software-developer-c-siemens-healthcare-bengaluru-1-to-7-years-031226500761",
+    "source": "naukri",
+    "company": "Siemens Healthineers",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500810",
+    "title": "Analyst - GHRSS",
+    "url": "https://www.naukri.com/job-listings-analyst-ghrss-artex-risk-solutions-bengaluru-1-to-4-years-031226500810",
+    "source": "naukri",
+    "company": "Artex Risk Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T13:15:40.603621+00:00",
+    "status": "queued"
   }
 ]
