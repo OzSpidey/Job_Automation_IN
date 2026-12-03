@@ -279,5 +279,125 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "031226503039",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-nibble-software-technologies-pvt-ltd-new-delhi-1-to-3-years-031226503039",
+    "source": "naukri",
+    "company": "Nibble Software Technologies",
+    "location": "New Delhi",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226502382",
+    "title": "Full - stack developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-superwise-mumbai-0-to-1-years-031226502382",
+    "source": "naukri",
+    "company": "Superwise Construction Management Software",
+    "location": "Mumbai",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226502674",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-irs-technologies-nagpur-1-to-4-years-031226502674",
+    "source": "naukri",
+    "company": "IRS Technologies",
+    "location": "Nagpur",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226029077",
+    "title": "Analyst / Associate",
+    "url": "https://www.naukri.com/job-listings-analyst-associate-russell-tobin-mumbai-thane-navi-mumbai-0-to-5-years-031226029077",
+    "source": "naukri",
+    "company": "Russell Tobin",
+    "location": "Mumbai, Thane, Navi Mumbai",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500177",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500177",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500214",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500214",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500394",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-procol-gurugram-0-to-2-years-031226500394",
+    "source": "naukri",
+    "company": "Procol",
+    "location": "Gurugram",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500695",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-accufy-hyderabad-0-to-4-years-031226500695",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500723",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-accufy-hyderabad-0-to-2-years-031226500723",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500761",
+    "title": "Software Developer - C#",
+    "url": "https://www.naukri.com/job-listings-software-developer-c-siemens-healthcare-bengaluru-1-to-7-years-031226500761",
+    "source": "naukri",
+    "company": "Siemens Healthineers",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500810",
+    "title": "Analyst - GHRSS",
+    "url": "https://www.naukri.com/job-listings-analyst-ghrss-artex-risk-solutions-bengaluru-1-to-4-years-031226500810",
+    "source": "naukri",
+    "company": "Artex Risk Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226010947",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-031226010947",
+    "source": "naukri",
+    "company": "TresVista",
+    "location": "Pune",
+    "queued_at": "2026-12-03T11:15:13.476965+00:00",
+    "status": "queued"
   }
 ]
