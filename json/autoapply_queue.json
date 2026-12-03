@@ -279,5 +279,85 @@
     "queued_at": "2026-12-03T05:14:59.651618+00:00",
     "status": "queued",
     "attempts": 2
+  },
+  {
+    "job_id": "031226500177",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500177",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500214",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-6-years-031226500214",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500394",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-procol-gurugram-0-to-2-years-031226500394",
+    "source": "naukri",
+    "company": "Procol",
+    "location": "Gurugram",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500695",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-accufy-hyderabad-0-to-4-years-031226500695",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500723",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-accufy-hyderabad-0-to-2-years-031226500723",
+    "source": "naukri",
+    "company": "Accufy",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226023987",
+    "title": "Application Developer",
+    "url": "https://www.naukri.com/job-listings-application-developer-ather-energy-bengaluru-1-to-2-years-031226023987",
+    "source": "naukri",
+    "company": "Ather Energy",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500761",
+    "title": "Software Developer - C#",
+    "url": "https://www.naukri.com/job-listings-software-developer-c-siemens-healthcare-bengaluru-1-to-7-years-031226500761",
+    "source": "naukri",
+    "company": "Siemens Healthineers",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "031226500810",
+    "title": "Analyst - GHRSS",
+    "url": "https://www.naukri.com/job-listings-analyst-ghrss-artex-risk-solutions-bengaluru-1-to-4-years-031226500810",
+    "source": "naukri",
+    "company": "Artex Risk Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-03T09:16:00.797311+00:00",
+    "status": "queued"
   }
 ]
