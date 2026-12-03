@@ -268,5 +268,15 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "031226010947",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-tresvista-financial-services-pune-0-to-2-years-031226010947",
+    "source": "naukri",
+    "company": "TresVista",
+    "location": "Pune",
+    "queued_at": "2026-12-03T05:14:59.651618+00:00",
+    "status": "queued"
   }
 ]
