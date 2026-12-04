@@ -270,17 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "041226031878",
-    "title": "Quantitative Researcher",
-    "url": "https://www.naukri.com/job-listings-quantitative-researcher-yms-financial-gurugram-0-to-3-years-041226031878",
-    "source": "naukri",
-    "company": "YMS Financial",
-    "location": "Gurugram",
-    "queued_at": "2026-12-04T15:16:13.961477+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "041226019982",
     "title": "Software Developer",
     "url": "https://www.naukri.com/job-listings-software-developer-hps-lab-designs-bhopal-1-to-3-years-041226019982",
@@ -289,6 +278,6 @@
     "location": "Bhopal(Arera Colony)",
     "queued_at": "2026-12-04T17:15:50.670446+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
