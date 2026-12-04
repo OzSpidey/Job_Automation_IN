@@ -12649,5 +12649,38 @@
     "queued_at": "2026-12-04T15:16:13.961477+00:00",
     "status": "applied",
     "applied_at": "2026-12-04T15:19:06.611251+00:00"
+  },
+  {
+    "job_id": "041226931565",
+    "title": "IT Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-it-full-stack-developer-orient-exchange-financial-services-p-ltd-bengaluru-1-to-3-years-041226931565",
+    "source": "naukri",
+    "company": "Orient Exchange And Financial Services",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T17:15:50.670446+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-04T17:18:38.528262+00:00"
+  },
+  {
+    "job_id": "041226931292",
+    "title": "Job Description: Genesys iWD Developer",
+    "url": "https://www.naukri.com/job-listings-description-genesys-iwd-developer-synechron-technologies-pvt-ltd-bengaluru-1-to-6-years-041226931292",
+    "source": "naukri",
+    "company": "Synechron",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T17:15:50.670446+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-04T17:19:01.499260+00:00"
+  },
+  {
+    "job_id": "041226931268",
+    "title": "Power Curve Developer",
+    "url": "https://www.naukri.com/job-listings-power-curve-developer-synechron-technologies-pvt-ltd-bengaluru-1-to-6-years-041226931268",
+    "source": "naukri",
+    "company": "Synechron",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T17:15:50.670446+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-04T17:19:19.960247+00:00"
   }
 ]
