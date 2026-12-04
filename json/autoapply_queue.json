@@ -301,5 +301,255 @@
     "queued_at": "2026-12-04T13:14:51.156170+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "041226504963",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-iifl-home-finance-thane-0-to-5-years-041226504963",
+    "source": "naukri",
+    "company": "IIFL Home Finance",
+    "location": "Thane",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226504524",
+    "title": "Fresher AI Engineer",
+    "url": "https://www.naukri.com/job-listings-fresher-ai-engineer-grhombus-technologies-warangal-hyderabad-nizamabad-0-to-2-years-041226504524",
+    "source": "naukri",
+    "company": "Grhombus Technologies",
+    "location": "Warangal, Hyderabad, Nizamabad",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226031878",
+    "title": "Quantitative Researcher",
+    "url": "https://www.naukri.com/job-listings-quantitative-researcher-yms-financial-gurugram-0-to-3-years-041226031878",
+    "source": "naukri",
+    "company": "YMS Financial",
+    "location": "Gurugram",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "290726033470",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-shubham-housing-development-finance-gurugram-0-to-2-years-290726033470",
+    "source": "naukri",
+    "company": "Shubham Housing Development Finance",
+    "location": "Gurugram",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226504887",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-latentview-panipat-yamunanagar-faridabad-sonipat-gurugram-hisar-1-to-5-years-041226504887",
+    "source": "naukri",
+    "company": "LatentView",
+    "location": "Panipat, Yamunanagar, Faridabad, Sonipat, Gurugram, Hisar",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226500608",
+    "title": "Graduate / Jr Software Engineer",
+    "url": "https://www.naukri.com/job-listings-graduate-jr-software-engineer-virtualware-innovations-bengaluru-0-to-2-years-041226500608",
+    "source": "naukri",
+    "company": "Virtualware Innovations",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502908",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-permutehq-gurugram-0-to-3-years-041226502908",
+    "source": "naukri",
+    "company": "Permutehq",
+    "location": "Gurugram",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226927312",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-shashwath-solution-pune-0-to-1-years-041226927312",
+    "source": "naukri",
+    "company": "Shashwath Solution",
+    "location": "Pune",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226500443",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-secure-application-chennai-1-to-5-years-041226500443",
+    "source": "naukri",
+    "company": "Secure Application",
+    "location": "Chennai",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226926976",
+    "title": "Full stack developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-shashwath-solution-pune-1-to-2-years-041226926976",
+    "source": "naukri",
+    "company": "Shashwath Solution",
+    "location": "Pune",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226927251",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-shashwath-solution-noida-1-to-3-years-041226927251",
+    "source": "naukri",
+    "company": "Shashwath Solution",
+    "location": "Noida",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226503288",
+    "title": "NS ENGINEERS",
+    "url": "https://www.naukri.com/job-listings-ns-engineers-ns-engineers-kadi-ahmedabad-0-to-3-years-041226503288",
+    "source": "naukri",
+    "company": "NS Engineers",
+    "location": "Kadi, Ahmedabad",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502967",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-pydah-educational-institutions-kakinada-1-to-4-years-041226502967",
+    "source": "naukri",
+    "company": "Pydah Educational Institutions",
+    "location": "Kakinada",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502574",
+    "title": "Ontology Engineer",
+    "url": "https://www.naukri.com/job-listings-ontology-engineer-ifortis-corporate-bengaluru-1-to-4-years-041226502574",
+    "source": "naukri",
+    "company": "Ifortis Worldwide",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501401",
+    "title": "Engineers",
+    "url": "https://www.naukri.com/job-listings-engineers-hummingwave-technologies-bengaluru-1-to-3-years-041226501401",
+    "source": "naukri",
+    "company": "Hummingwave Technologies",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226503059",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-indore-1-to-5-years-041226503059",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Indore",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502874",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-movements-digital-india-p-ltd-coimbatore-0-to-2-years-041226502874",
+    "source": "naukri",
+    "company": "Movements Digital India P Ltd",
+    "location": "Coimbatore",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502660",
+    "title": "Audience Developer - Music",
+    "url": "https://www.naukri.com/job-listings-audience-developer-music-whacked-out-media-hyderabad-1-to-5-years-041226502660",
+    "source": "naukri",
+    "company": "Whacked Out",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502407",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bengaluru-1-to-5-years-041226502407",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226502308",
+    "title": "Grafana Developer",
+    "url": "https://www.naukri.com/job-listings-grafana-developer-perydot-mumbai-bengaluru-1-to-5-years-041226502308",
+    "source": "naukri",
+    "company": "Perydot",
+    "location": "Mumbai, Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501418",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-041226501418",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501351",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-pune-1-to-4-years-041226501351",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Pune",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501234",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-kolkata-1-to-5-years-041226501234",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Kolkata",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501219",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-kolkata-1-to-5-years-041226501219",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Kolkata",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226504068",
+    "title": "Competitive System Power & Performance Engineer",
+    "url": "https://www.naukri.com/job-listings-competitive-system-power-performance-engineer-advanced-micro-devices-inc-bengaluru-0-to-2-years-041226504068",
+    "source": "naukri",
+    "company": "Advanced Micro Devices (AMD)",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T15:16:13.961477+00:00",
+    "status": "queued"
   }
 ]
