@@ -270,16 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "041226012038",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-jugla-technologies-bengaluru-0-to-1-years-041226012038",
-    "source": "naukri",
-    "company": "Jugla Technologies",
-    "location": "Remote",
-    "queued_at": "2026-12-04T07:14:59.622088+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "041226014399",
     "title": "Engineer",
     "url": "https://www.naukri.com/job-listings-engineer-lumax-industries-pune-1-to-4-years-041226014399",
@@ -287,16 +277,7 @@
     "company": "Lumax Industries",
     "location": "Pune(Bhosari +1)",
     "queued_at": "2026-12-04T07:14:59.622088+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "041226013862",
-    "title": "ECAD Engineer - Satyam Venture - Chennai",
-    "url": "https://www.naukri.com/job-listings-ecad-engineer-satyam-venture-chennai-satven-chennai-1-to-6-years-041226013862",
-    "source": "naukri",
-    "company": "Satven",
-    "location": "Chennai",
-    "queued_at": "2026-12-04T07:14:59.622088+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
