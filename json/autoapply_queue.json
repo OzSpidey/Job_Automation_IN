@@ -268,16 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "041226019982",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-hps-lab-designs-bhopal-1-to-3-years-041226019982",
-    "source": "naukri",
-    "company": "HPS Lab Designs",
-    "location": "Bhopal(Arera Colony)",
-    "queued_at": "2026-12-04T17:15:50.670446+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
