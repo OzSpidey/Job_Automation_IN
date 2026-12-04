@@ -279,5 +279,75 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "041226500608",
+    "title": "Graduate / Jr Software Engineer",
+    "url": "https://www.naukri.com/job-listings-graduate-jr-software-engineer-virtualware-innovations-bengaluru-0-to-2-years-041226500608",
+    "source": "naukri",
+    "company": "Virtualware Innovations",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226500443",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-secure-application-chennai-1-to-5-years-041226500443",
+    "source": "naukri",
+    "company": "Secure Application",
+    "location": "Chennai",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226025813",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-careersource-chennai-coimbatore-bengaluru-0-to-1-years-041226025813",
+    "source": "naukri",
+    "company": "Careersource",
+    "location": "Chennai, Coimbatore, Bengaluru",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226021218",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-casagrand-chennai-0-to-3-years-041226021218",
+    "source": "naukri",
+    "company": "Casagrand",
+    "location": "Chennai",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226019982",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-hps-lab-designs-bhopal-1-to-3-years-041226019982",
+    "source": "naukri",
+    "company": "HPS Lab Designs",
+    "location": "Bhopal(Arera Colony)",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501234",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-kolkata-1-to-5-years-041226501234",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Kolkata",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226501219",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-kolkata-1-to-5-years-041226501219",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Kolkata",
+    "queued_at": "2026-12-04T11:14:58.263892+00:00",
+    "status": "queued"
   }
 ]
