@@ -278,7 +278,7 @@
     "location": "Hybrid - Coimbatore, Bengaluru",
     "queued_at": "2026-12-07T07:15:10.905986+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "071226007210",
@@ -289,6 +289,6 @@
     "location": "Gurugram",
     "queued_at": "2026-12-07T07:15:10.905986+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
