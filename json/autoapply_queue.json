@@ -268,5 +268,25 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "071226006711",
+    "title": "Infosec Engineer",
+    "url": "https://www.naukri.com/job-listings-infosec-engineer-robotico-digital-llp-coimbatore-bengaluru-1-to-2-years-071226006711",
+    "source": "naukri",
+    "company": "Robotico Digital Llp",
+    "location": "Hybrid - Coimbatore, Bengaluru",
+    "queued_at": "2026-12-07T07:15:10.905986+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226007210",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-tresvista-financial-services-gurugram-0-to-2-years-071226007210",
+    "source": "naukri",
+    "company": "TresVista",
+    "location": "Gurugram",
+    "queued_at": "2026-12-07T07:15:10.905986+00:00",
+    "status": "queued"
   }
 ]
