@@ -12748,5 +12748,27 @@
     "queued_at": "2026-12-07T11:15:01.026120+00:00",
     "status": "applied",
     "applied_at": "2026-12-07T11:17:46.101263+00:00"
+  },
+  {
+    "job_id": "071226031255",
+    "title": "Remote | Work From Home | Hybrid - Software Developer - 100+ Vacancies",
+    "url": "https://www.naukri.com/job-listings-remote-work-from-home-hybrid-software-developer-100-vacancies-analytic-minds-delhi-ncr-0-to-5-years-071226031255",
+    "source": "naukri",
+    "company": "Analytic Minds",
+    "location": "Hybrid - Delhi / NCR",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T13:16:49.672575+00:00"
+  },
+  {
+    "job_id": "071226923350",
+    "title": "Analyst - Abstractions",
+    "url": "https://www.naukri.com/job-listings-analyst-abstractions-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-0-to-5-years-071226923350",
+    "source": "naukri",
+    "company": "Jones Lang Lasalle Property Consultants",
+    "location": "Gurugram",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T13:17:56.132556+00:00"
   }
 ]
