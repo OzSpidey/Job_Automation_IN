@@ -12704,5 +12704,49 @@
     "queued_at": "2026-12-07T05:15:22.236345+00:00",
     "status": "applied",
     "applied_at": "2026-12-07T05:16:40.317433+00:00"
+  },
+  {
+    "job_id": "071226021626",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ibrowsejobs-technologies-bengaluru-0-to-5-years-071226021626",
+    "source": "naukri",
+    "company": "Ibrowsejobs Technologies",
+    "location": "Remote",
+    "queued_at": "2026-12-07T11:15:01.026120+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T11:16:16.141679+00:00"
+  },
+  {
+    "job_id": "071226020708",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-tulip-diagnostics-pvt-ltd-panaji-0-to-5-years-071226020708",
+    "source": "naukri",
+    "company": "Tulip Diagnostics",
+    "location": "Panaji",
+    "queued_at": "2026-12-07T11:15:01.026120+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T11:17:26.801672+00:00"
+  },
+  {
+    "job_id": "071226017708",
+    "title": "Installation Engineers - Freshers",
+    "url": "https://www.naukri.com/job-listings-installation-engineers-freshers-ranext-technologies-noida-gurugram-0-to-1-years-071226017708",
+    "source": "naukri",
+    "company": "Ranext Technologies",
+    "location": "Noida, Gurugram",
+    "queued_at": "2026-12-07T11:15:01.026120+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T11:17:36.409947+00:00"
+  },
+  {
+    "job_id": "071226918048",
+    "title": "Analyst - Prior Authorization",
+    "url": "https://www.naukri.com/job-listings-analyst-prior-authorization-golden-opportunities-pvt-ltd-mumbai-1-to-4-years-071226918048",
+    "source": "naukri",
+    "company": "Leading Client",
+    "location": "Mumbai",
+    "queued_at": "2026-12-07T11:15:01.026120+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-07T11:17:46.101263+00:00"
   }
 ]
