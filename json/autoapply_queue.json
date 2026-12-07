@@ -270,28 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "071226017738",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-brightly-delhi-ncr-0-to-1-years-071226017738",
-    "source": "naukri",
-    "company": "Brightly",
-    "location": "Delhi / NCR",
-    "queued_at": "2026-12-07T11:15:01.026120+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "071226019385",
-    "title": "Presale Analyst/ Capture Analyst",
-    "url": "https://www.naukri.com/job-listings-presale-analyst-capture-analyst-learnfly-gurugram-bengaluru-delhi-ncr-1-to-5-years-071226019385",
-    "source": "naukri",
-    "company": "Learnfly",
-    "location": "Gurugram, Bengaluru, Delhi / NCR",
-    "queued_at": "2026-12-07T11:15:01.026120+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "071226031001",
     "title": "Java Developer",
     "url": "https://www.naukri.com/job-listings-java-developer-newgen-pune-1-to-3-years-071226031001",
@@ -300,7 +278,7 @@
     "location": "Pune",
     "queued_at": "2026-12-07T13:15:33.586557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "071226007210",
@@ -311,6 +289,6 @@
     "location": "Gurugram",
     "queued_at": "2026-12-07T13:15:33.586557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
