@@ -290,5 +290,385 @@
     "queued_at": "2026-12-07T11:15:01.026120+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "071226031255",
+    "title": "Remote | Work From Home | Hybrid - Software Developer - 100+ Vacancies",
+    "url": "https://www.naukri.com/job-listings-remote-work-from-home-hybrid-software-developer-100-vacancies-analytic-minds-delhi-ncr-0-to-5-years-071226031255",
+    "source": "naukri",
+    "company": "Analytic Minds",
+    "location": "Hybrid - Delhi / NCR",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226504308",
+    "title": "Site Reliability Engineering Trainer",
+    "url": "https://www.naukri.com/job-listings-site-reliability-engineering-trainer-getin-technologies-kovilpatti-1-to-5-years-071226504308",
+    "source": "naukri",
+    "company": "Getin Technologies",
+    "location": "Kovilpatti",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503380",
+    "title": "Full stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-okulr-techminds-bengaluru-1-to-2-years-071226503380",
+    "source": "naukri",
+    "company": "Okulr Techminds",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503441",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-liveblack-full-stack-digital-agency-ahmedabad-1-to-6-years-071226503441",
+    "source": "naukri",
+    "company": "Liveblack Full Stack Digital Agency",
+    "location": "Ahmedabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226031001",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-newgen-pune-1-to-3-years-071226031001",
+    "source": "naukri",
+    "company": "Newgen",
+    "location": "Pune",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226504530",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226504530",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503911",
+    "title": "Java FS Developer",
+    "url": "https://www.naukri.com/job-listings-java-fs-developer-cgi-information-systems-and-management-consultants-bengaluru-1-to-9-years-071226503911",
+    "source": "naukri",
+    "company": "CGI",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226504470",
+    "title": "C++ Trainer",
+    "url": "https://www.naukri.com/job-listings-c-trainer-getin-technologies-kovilpatti-0-to-3-years-071226504470",
+    "source": "naukri",
+    "company": "Getin Technologies",
+    "location": "Kovilpatti",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226506091",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-cryptomize-new-delhi-1-to-4-years-071226506091",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226505007",
+    "title": "Proving Engineer",
+    "url": "https://www.naukri.com/job-listings-proving-engineer-tvs-motor-company-hosur-1-to-3-years-071226505007",
+    "source": "naukri",
+    "company": "TVS Motor",
+    "location": "Hosur",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503358",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-techno-experts-pune-1-to-2-years-071226503358",
+    "source": "naukri",
+    "company": "Techno Experts",
+    "location": "Pune",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226502845",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-071226502845",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226923350",
+    "title": "Analyst - Abstractions",
+    "url": "https://www.naukri.com/job-listings-analyst-abstractions-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-0-to-5-years-071226923350",
+    "source": "naukri",
+    "company": "Jones Lang Lasalle Property Consultants",
+    "location": "Gurugram",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226505602",
+    "title": "Political Analyst",
+    "url": "https://www.naukri.com/job-listings-political-analyst-cryptomize-new-delhi-1-to-5-years-071226505602",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226505244",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-vivriti-capital-chennai-1-to-6-years-071226505244",
+    "source": "naukri",
+    "company": "Vivriti Capital",
+    "location": "Chennai",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503768",
+    "title": "Developers",
+    "url": "https://www.naukri.com/job-listings-developers-neti-software-services-llp-hyderabad-0-to-2-years-071226503768",
+    "source": "naukri",
+    "company": "Neti%20software%20services%20llp",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503362",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-techno-experts-pune-1-to-2-years-071226503362",
+    "source": "naukri",
+    "company": "Techno Experts",
+    "location": "Pune",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226502846",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-pune-1-to-5-years-071226502846",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Pune",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226502844",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-071226502844",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226503322",
+    "title": "Formal Verification Engineer",
+    "url": "https://www.naukri.com/job-listings-formal-verification-engineer-nvidia-gurugram-bengaluru-1-to-6-years-071226503322",
+    "source": "naukri",
+    "company": "Nvidia",
+    "location": "Gurugram, Bengaluru",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226501909",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-nordic-drizit-tech-gurugram-0-to-3-years-071226501909",
+    "source": "naukri",
+    "company": "Nordic Drizit Tech",
+    "location": "Gurugram",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226501765",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-resollect-bengaluru-0-to-2-years-071226501765",
+    "source": "naukri",
+    "company": "Resollect",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500452",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-hl-tech-india-private-limited-bhopal-1-to-2-years-071226500452",
+    "source": "naukri",
+    "company": "HL Tech India",
+    "location": "Bhopal",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500626",
+    "title": "Python developers",
+    "url": "https://www.naukri.com/job-listings-python-developers-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226500626",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226502183",
+    "title": "NS ENGINEERS",
+    "url": "https://www.naukri.com/job-listings-ns-engineers-ns-engineers-ahmedabad-0-to-3-years-071226502183",
+    "source": "naukri",
+    "company": "NS Engineers",
+    "location": "Ahmedabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226501155",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-cryptomize-new-delhi-1-to-4-years-071226501155",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500917",
+    "title": "Reverse Engineer",
+    "url": "https://www.naukri.com/job-listings-reverse-engineer-cryptomize-new-delhi-1-to-4-years-071226500917",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500844",
+    "title": "Reverse Engineer",
+    "url": "https://www.naukri.com/job-listings-reverse-engineer-cryptomize-new-delhi-1-to-4-years-071226500844",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500632",
+    "title": "CI/CD Engineer",
+    "url": "https://www.naukri.com/job-listings-ci-cd-engineer-training-basket-noida-0-to-1-years-071226500632",
+    "source": "naukri",
+    "company": "Training Basket",
+    "location": "Noida",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500578",
+    "title": "NS ENGINEERS",
+    "url": "https://www.naukri.com/job-listings-ns-engineers-ns-engineers-ahmedabad-1-to-6-years-071226500578",
+    "source": "naukri",
+    "company": "NS Engineers",
+    "location": "Ahmedabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500448",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-ormatrix-cuddalore-1-to-3-years-071226500448",
+    "source": "naukri",
+    "company": "Ormatrix",
+    "location": "Cuddalore",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500181",
+    "title": "NS ENGINEERS",
+    "url": "https://www.naukri.com/job-listings-ns-engineers-ns-engineers-ahmedabad-1-to-2-years-071226500181",
+    "source": "naukri",
+    "company": "NS Engineers",
+    "location": "Ahmedabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226501977",
+    "title": "Grafana Developer",
+    "url": "https://www.naukri.com/job-listings-grafana-developer-perydot-mumbai-1-to-5-years-071226501977",
+    "source": "naukri",
+    "company": "Perydot",
+    "location": "Mumbai",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226501121",
+    "title": "Political Analyst",
+    "url": "https://www.naukri.com/job-listings-political-analyst-cryptomize-new-delhi-1-to-5-years-071226501121",
+    "source": "naukri",
+    "company": "Cryptomize",
+    "location": "New Delhi",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500082",
+    "title": "Climate Adaptation - Analyst",
+    "url": "https://www.naukri.com/job-listings-climate-adaptation-analyst-iss-stoxx-mumbai-1-to-3-years-071226500082",
+    "source": "naukri",
+    "company": "ISS Stoxx",
+    "location": "Mumbai",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500061",
+    "title": "Climate Adaptation - Analyst",
+    "url": "https://www.naukri.com/job-listings-climate-adaptation-analyst-iss-corporate-solutions-mumbai-1-to-3-years-071226500061",
+    "source": "naukri",
+    "company": "ISS Corporate Solutions",
+    "location": "Mumbai",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226500625",
+    "title": "Performance Engineer",
+    "url": "https://www.naukri.com/job-listings-performance-engineer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226500625",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "071226007210",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-tresvista-financial-services-gurugram-0-to-2-years-071226007210",
+    "source": "naukri",
+    "company": "TresVista",
+    "location": "Gurugram",
+    "queued_at": "2026-12-07T13:15:33.586557+00:00",
+    "status": "queued"
   }
 ]
