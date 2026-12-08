@@ -365,5 +365,295 @@
     "location": "Noida",
     "queued_at": "2026-12-08T13:14:59.574704+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "081226056564",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-sunbrilo-technology-bengaluru-0-to-1-years-081226056564",
+    "source": "naukri",
+    "company": "Sunbrilo Technology",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500995",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-3-years-081226500995",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226944215",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-capgemini-technology-services-india-limited-navi-mumbai-0-to-5-years-081226944215",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Navi Mumbai",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501575",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-0-to-5-years-081226501575",
+    "source": "naukri",
+    "company": "Cisco",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501377",
+    "title": "Software Developer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-software-developer-fresher-cygnus-software-pvtltd-coimbatore-0-to-2-years-081226501377",
+    "source": "naukri",
+    "company": "Cygnus Software",
+    "location": "Coimbatore",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226503897",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-ocena-smart-solutions-mohali-1-to-3-years-081226503897",
+    "source": "naukri",
+    "company": "Ocena Smart Solutions",
+    "location": "Mohali",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501608",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-spirangle-technologies-pune-1-to-3-years-081226501608",
+    "source": "naukri",
+    "company": "Spirangle Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500684",
+    "title": "Backend developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-anainfo-pvt-ltd-madurai-1-to-3-years-081226500684",
+    "source": "naukri",
+    "company": "Anainfo",
+    "location": "Madurai",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500660",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-digitalboosts-noida-1-to-2-years-081226500660",
+    "source": "naukri",
+    "company": "Digitalboosts",
+    "location": "Noida",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501063",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-apxor-hyderabad-1-to-3-years-081226501063",
+    "source": "naukri",
+    "company": "Apxor",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226952775",
+    "title": "Sky-high Proxy Engineer",
+    "url": "https://www.naukri.com/job-listings-sky-high-proxy-engineer-capgemini-technology-services-india-limited-navi-mumbai-0-to-5-years-081226952775",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Navi Mumbai",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226503589",
+    "title": "Nextflow Engineer",
+    "url": "https://www.naukri.com/job-listings-nextflow-engineer-testq-technologies-limited-remote-1-to-5-years-081226503589",
+    "source": "naukri",
+    "company": "TESTQ Technologies",
+    "location": "Remote",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226502668",
+    "title": "ENGINEER",
+    "url": "https://www.naukri.com/job-listings-engineer-spml-infra-limited-kolkata-1-to-3-years-081226502668",
+    "source": "naukri",
+    "company": "Spml Infra",
+    "location": "Kolkata",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501778",
+    "title": "Engineer - Standardization",
+    "url": "https://www.naukri.com/job-listings-engineer-standardization-ashok-layland-chennai-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-1-to-8-years-081226501778",
+    "source": "naukri",
+    "company": "Ashok Layland Chennai",
+    "location": "Madurai, Tiruppur, Salem, Chennai, Tiruchirappalli, Coimbatore",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501755",
+    "title": "Engineer - Loadbody",
+    "url": "https://www.naukri.com/job-listings-engineer-loadbody-ashok-layland-chennai-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-1-to-8-years-081226501755",
+    "source": "naukri",
+    "company": "Ashok Layland Chennai",
+    "location": "Madurai, Tiruppur, Salem, Chennai, Tiruchirappalli, Coimbatore",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501754",
+    "title": "Engineer - Loadbody",
+    "url": "https://www.naukri.com/job-listings-engineer-loadbody-ashok-layland-chennai-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-1-to-8-years-081226501754",
+    "source": "naukri",
+    "company": "Ashok Layland Chennai",
+    "location": "Madurai, Tiruppur, Salem, Chennai, Tiruchirappalli, Coimbatore",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501753",
+    "title": "Engineer - HAVC",
+    "url": "https://www.naukri.com/job-listings-engineer-havc-ashok-layland-chennai-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-1-to-8-years-081226501753",
+    "source": "naukri",
+    "company": "Ashok Layland Chennai",
+    "location": "Madurai, Tiruppur, Salem, Chennai, Tiruchirappalli, Coimbatore",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501291",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-081226501291",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501217",
+    "title": "Engineering & Technology Professional",
+    "url": "https://www.naukri.com/job-listings-engineering-technology-professional-jf-biogas-bengaluru-0-to-4-years-081226501217",
+    "source": "naukri",
+    "company": "JF Biogas",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500754",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-cognifront-nashik-1-to-3-years-081226500754",
+    "source": "naukri",
+    "company": "Cognifront",
+    "location": "Nashik",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500749",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-cognifront-nashik-1-to-4-years-081226500749",
+    "source": "naukri",
+    "company": "Cognifront",
+    "location": "Nashik",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226503828",
+    "title": "Quadient Developer",
+    "url": "https://www.naukri.com/job-listings-quadient-developer-envision-technology-solutions-tech-think-infotech-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-1-to-4-years-081226503828",
+    "source": "naukri",
+    "company": "Envision Technology Solutions",
+    "location": "Mumbai, Nagpur, Thane, Nashik, Pune, Chhatrapati Sambhajinagar",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501676",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-apxor-hyderabad-1-to-4-years-081226501676",
+    "source": "naukri",
+    "company": "Apxor",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226501289",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-pune-1-to-5-years-081226501289",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Pune",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500720",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-081226500720",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226500719",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-chennai-1-to-5-years-081226500719",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Chennai",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226504820",
+    "title": "Formal Verification Engineer",
+    "url": "https://www.naukri.com/job-listings-formal-verification-engineer-nvidia-bengaluru-1-to-6-years-081226504820",
+    "source": "naukri",
+    "company": "Nvidia",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226911668",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-capgemini-technology-services-india-limited-bengaluru-0-to-5-years-081226911668",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "081226911473",
+    "title": "OTN Developer",
+    "url": "https://www.naukri.com/job-listings-otn-developer-capgemini-technology-services-india-limited-chennai-1-to-6-years-081226911473",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Chennai",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued"
   }
 ]
