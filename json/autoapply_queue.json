@@ -268,16 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "081226056564",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-sunbrilo-technology-bengaluru-0-to-1-years-081226056564",
-    "source": "naukri",
-    "company": "Sunbrilo Technology",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-08T15:14:57.652641+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
