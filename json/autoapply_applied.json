@@ -12770,5 +12770,115 @@
     "queued_at": "2026-12-07T13:15:33.586557+00:00",
     "status": "applied",
     "applied_at": "2026-12-07T13:17:56.132556+00:00"
+  },
+  {
+    "job_id": "081226951020",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-indian-mesh-pvt-ltd-mohali-zirakpur-1-to-2-years-081226951020",
+    "source": "naukri",
+    "company": "Indian Mesh",
+    "location": "Mohali, Zirakpur",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:16:50.101445+00:00"
+  },
+  {
+    "job_id": "081226950999",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-indian-mesh-pvt-ltd-mohali-zirakpur-1-to-2-years-081226950999",
+    "source": "naukri",
+    "company": "Indian Mesh",
+    "location": "Mohali, Zirakpur",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:16:59.835494+00:00"
+  },
+  {
+    "job_id": "081226950962",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-indian-mesh-pvt-ltd-mohali-zirakpur-1-to-2-years-081226950962",
+    "source": "naukri",
+    "company": "Indian Mesh",
+    "location": "Mohali, Zirakpur",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:17:09.521383+00:00"
+  },
+  {
+    "job_id": "081226053067",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-net-connect-bengaluru-1-to-2-years-081226053067",
+    "source": "naukri",
+    "company": "Net Connect",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:17:23.549380+00:00"
+  },
+  {
+    "job_id": "081226501563",
+    "title": "ZR_350_Commissions Analyst",
+    "url": "https://www.naukri.com/job-listings-zr-350-commissions-analyst-priority-technology-holdings-chandigarh-0-to-4-years-081226501563",
+    "source": "naukri",
+    "company": "Finxera",
+    "location": "Chandigarh",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:19:51.173675+00:00"
+  },
+  {
+    "job_id": "081226003621",
+    "title": "Urgent requirement For software developer fresher- Chennai",
+    "url": "https://www.naukri.com/job-listings-urgent-requirement-for-software-developer-fresher-chennai-z-tech-solutions-chennai-0-to-1-years-081226003621",
+    "source": "naukri",
+    "company": "Z Tech Solutions",
+    "location": "Chennai",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:20:34.493970+00:00"
+  },
+  {
+    "job_id": "081226910283",
+    "title": "SFCC Backend Developer",
+    "url": "https://www.naukri.com/job-listings-sfcc-backend-developer-forward-eye-technologies-pune-1-to-3-years-081226910283",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:20:44.259420+00:00"
+  },
+  {
+    "job_id": "081226908786",
+    "title": "SFCC Backend Developer",
+    "url": "https://www.naukri.com/job-listings-sfcc-backend-developer-forward-eye-technologies-noida-1-to-3-years-081226908786",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Noida",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:20:53.925566+00:00"
+  },
+  {
+    "job_id": "081226910438",
+    "title": "Dell One Identity Developer",
+    "url": "https://www.naukri.com/job-listings-dell-one-identity-developer-forward-eye-technologies-pune-1-to-3-years-081226910438",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:21:30.765907+00:00"
+  },
+  {
+    "job_id": "081226909761",
+    "title": "OMI Developer",
+    "url": "https://www.naukri.com/job-listings-omi-developer-forward-eye-technologies-pune-1-to-4-years-081226909761",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-08T13:21:40.350211+00:00"
   }
 ]
