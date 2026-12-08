@@ -1,5 +1,93 @@
 [
   {
+    "job_id": "081226049745",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-bengaluru-0-to-1-years-081226049745",
+    "source": "naukri",
+    "company": "Nxtwave Disruptive Technologies",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226022046",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-tata-communications-chennai-1-to-2-years-081226022046",
+    "source": "naukri",
+    "company": "Tata Communications",
+    "location": "Chennai",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226025837",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-xyloite-technologies-coimbatore-1-to-2-years-081226025837",
+    "source": "naukri",
+    "company": "Xyloite Technologies",
+    "location": "Coimbatore(Ganapathy )",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226924364",
+    "title": "Mechanical Engineering Professional",
+    "url": "https://www.naukri.com/job-listings-mechanical-engineering-professional-infosys-limited-chennai-1-to-3-years-081226924364",
+    "source": "naukri",
+    "company": "Infosys",
+    "location": "Chennai",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226021752",
+    "title": "Analyst- HYD",
+    "url": "https://www.naukri.com/job-listings-analyst-hyd-wipro-hyderabad-1-to-3-years-081226021752",
+    "source": "naukri",
+    "company": "Wipro",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226008597",
+    "title": "Python Software Developer",
+    "url": "https://www.naukri.com/job-listings-python-software-developer-genaide-pharmaceutical-ahmedabad-1-to-4-years-081226008597",
+    "source": "naukri",
+    "company": "Genaide Pharmaceutical",
+    "location": "Ahmedabad(Ahmedabad Cantonment)",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226906518",
+    "title": "Amazon connect Engineer",
+    "url": "https://www.naukri.com/job-listings-amazon-connect-engineer-infosys-limited-bengaluru-1-to-2-years-081226906518",
+    "source": "naukri",
+    "company": "Infosys",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T13:14:59.574704+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "081226056564",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-sunbrilo-technology-bengaluru-0-to-1-years-081226056564",
+    "source": "naukri",
+    "company": "Sunbrilo Technology",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-08T15:14:57.652641+00:00",
+    "status": "queued",
+    "attempts": 1
+  },
+  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -268,93 +356,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "081226049745",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-bengaluru-0-to-1-years-081226049745",
-    "source": "naukri",
-    "company": "Nxtwave Disruptive Technologies",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226022046",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-tata-communications-chennai-1-to-2-years-081226022046",
-    "source": "naukri",
-    "company": "Tata Communications",
-    "location": "Chennai",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226025837",
-    "title": "Python Developer",
-    "url": "https://www.naukri.com/job-listings-python-developer-xyloite-technologies-coimbatore-1-to-2-years-081226025837",
-    "source": "naukri",
-    "company": "Xyloite Technologies",
-    "location": "Coimbatore(Ganapathy )",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226924364",
-    "title": "Mechanical Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-mechanical-engineering-professional-infosys-limited-chennai-1-to-3-years-081226924364",
-    "source": "naukri",
-    "company": "Infosys",
-    "location": "Chennai",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226021752",
-    "title": "Analyst- HYD",
-    "url": "https://www.naukri.com/job-listings-analyst-hyd-wipro-hyderabad-1-to-3-years-081226021752",
-    "source": "naukri",
-    "company": "Wipro",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226008597",
-    "title": "Python Software Developer",
-    "url": "https://www.naukri.com/job-listings-python-software-developer-genaide-pharmaceutical-ahmedabad-1-to-4-years-081226008597",
-    "source": "naukri",
-    "company": "Genaide Pharmaceutical",
-    "location": "Ahmedabad(Ahmedabad Cantonment)",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226906518",
-    "title": "Amazon connect Engineer",
-    "url": "https://www.naukri.com/job-listings-amazon-connect-engineer-infosys-limited-bengaluru-1-to-2-years-081226906518",
-    "source": "naukri",
-    "company": "Infosys",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-08T13:14:59.574704+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "081226056564",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-sunbrilo-technology-bengaluru-0-to-1-years-081226056564",
-    "source": "naukri",
-    "company": "Sunbrilo Technology",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-08T15:14:57.652641+00:00",
-    "status": "queued",
-    "attempts": 1
   }
 ]
