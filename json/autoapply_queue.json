@@ -270,66 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "091226502145",
-    "title": "Software Developer (Client Interaction)",
-    "url": "https://www.naukri.com/job-listings-software-developer-client-interaction-irage-mumbai-0-to-1-years-091226502145",
-    "source": "naukri",
-    "company": "iRage Broking Services LLP",
-    "location": "Mumbai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226502381",
-    "title": "Associate Engineer - C++ Middleware",
-    "url": "https://www.naukri.com/job-listings-associate-engineer-c-middleware-harman-india-kalyani-bengaluru-1-to-3-years-091226502381",
-    "source": "naukri",
-    "company": "Harman International",
-    "location": "Kalyani, Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226502261",
-    "title": "Space Edge Computing Engineer",
-    "url": "https://www.naukri.com/job-listings-space-edge-computing-engineer-galaxeye-bengaluru-1-to-3-years-091226502261",
-    "source": "naukri",
-    "company": "Galaxeye",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226044835",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-zaveri-co-roorkee-radhanpur-sirohi-1-to-5-years-091226044835",
-    "source": "naukri",
-    "company": "Zaveri & Co",
-    "location": "Roorkee, Radhanpur, Sirohi",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226502758",
-    "title": "Customer Onboarding Specialist (Arrow.Trade)",
-    "url": "https://www.naukri.com/job-listings-customer-onboarding-specialist-arrow-trade-irage-mumbai-1-to-3-years-091226502758",
-    "source": "naukri",
-    "company": "iRage Broking Services LLP",
-    "location": "Mumbai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226502278",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bhubaneswar-bengaluru-1-to-5-years-091226502278",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bhubaneswar, Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "091226039893",
     "title": "Quant Developer/ Analyst - Electronic trading",
     "url": "https://www.naukri.com/job-listings-quant-developer-analyst-electronic-trading-mastermind-network-mumbai-all-areas-1-to-6-years-091226039893",
@@ -337,77 +277,8 @@
     "company": "A client of Mastermind network",
     "location": "Mumbai (All Areas)",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226908057",
-    "title": "Backend Developer - B1",
-    "url": "https://www.naukri.com/job-listings-backend-developer-b1-capgemini-technology-services-india-limited-hyderabad-0-to-5-years-091226908057",
-    "source": "naukri",
-    "company": "Capgemini",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501049",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-gramik-noida-1-to-2-years-091226501049",
-    "source": "naukri",
-    "company": "Gramik",
-    "location": "Noida",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501031",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226501031",
-    "source": "naukri",
-    "company": "Knowledgesprint Technologies",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226500874",
-    "title": "Python Developer",
-    "url": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226500874",
-    "source": "naukri",
-    "company": "Knowledgesprint Technologies",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501890",
-    "title": "Sr Cloud developer",
-    "url": "https://www.naukri.com/job-listings-sr-cloud-developer-hewlett-packard-enterprise-bengaluru-1-to-6-years-091226501890",
-    "source": "naukri",
-    "company": "Hewlett Packard Enterprise",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501546",
-    "title": "MLOps Engineer",
-    "url": "https://www.naukri.com/job-listings-mlops-engineer-auric-ai-labs-mumbai-bengaluru-1-to-5-years-091226501546",
-    "source": "naukri",
-    "company": "Auric Ai Labs",
-    "location": "Mumbai, Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226500826",
-    "title": "AI Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-ai-engineering-professional-techextensor-ahmedabad-0-to-2-years-091226500826",
-    "source": "naukri",
-    "company": "Techextensor",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "091226032232",
@@ -417,7 +288,8 @@
     "company": "Janya Associates",
     "location": "Hybrid - Hyderabad(Tarnaka)",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "091226029910",
@@ -427,47 +299,8 @@
     "company": "TalentAhead",
     "location": "Mumbai (All Areas)",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501482",
-    "title": "Security Engineer - Audit & Compliance (HFT)",
-    "url": "https://www.naukri.com/job-listings-security-engineer-audit-compliance-hft-irage-mumbai-1-to-5-years-091226501482",
-    "source": "naukri",
-    "company": "iRage Broking Services LLP",
-    "location": "Mumbai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501213",
-    "title": "Institutional Derivative Dealer",
-    "url": "https://www.naukri.com/job-listings-institutional-derivative-dealer-irage-mumbai-1-to-5-years-091226501213",
-    "source": "naukri",
-    "company": "iRage Broking Services LLP",
-    "location": "Mumbai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501909",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-djo-global-hyderabad-0-to-2-years-091226501909",
-    "source": "naukri",
-    "company": "DJO Global",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226019073",
-    "title": "Unlisted Analyst",
-    "url": "https://www.naukri.com/job-listings-unlisted-analyst-neo-wealth-mumbai-0-to-1-years-091226019073",
-    "source": "naukri",
-    "company": "Neo Wealth",
-    "location": "Mumbai(Lower Parel)",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "091226010209",
@@ -477,47 +310,8 @@
     "company": "Crisil",
     "location": "Mumbai",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501099",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-pune-1-to-5-years-091226501099",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Pune",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501064",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-mumbai-1-to-5-years-091226501064",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Mumbai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226502251",
-    "title": "Drupal Portal Stability & Performance Engineer",
-    "url": "https://www.naukri.com/job-listings-drupal-portal-stability-performance-engineer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226502251",
-    "source": "naukri",
-    "company": "Knowledgesprint Technologies",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226501573",
-    "title": "Design Verification Engineer",
-    "url": "https://www.naukri.com/job-listings-design-verification-engineer-texas-instruments-india-ltd-bengaluru-1-to-6-years-091226501573",
-    "source": "naukri",
-    "company": "Texas Instruments",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "091226008070",
@@ -527,57 +321,8 @@
     "company": "Nxtwave Disruptive Technologies",
     "location": "Hyderabad",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "121126929077",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-bengaluru-0-to-1-years-121126929077",
-    "source": "naukri",
-    "company": "Bajaj Finance",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091126000460",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-info-edge-ahmedabad-0-to-5-years-091126000460",
-    "source": "naukri",
-    "company": "Info Edge",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "111126929412",
-    "title": "Staff Site Reliability Engineer",
-    "url": "https://www.naukri.com/job-listings-staff-site-reliability-engineer-okta-identity-india-private-limited-bengaluru-0-to-3-years-111126929412",
-    "source": "naukri",
-    "company": "Okta",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226003318",
-    "title": "Java Developer | WFO | Panchkula",
-    "url": "https://www.naukri.com/job-listings-java-developer-wfo-panchkula-grazitti-interactive-panchkula-1-to-3-years-091226003318",
-    "source": "naukri",
-    "company": "Grazitti Interactive",
-    "location": "Panchkula",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "091226003079",
-    "title": "Java Developer- AEM",
-    "url": "https://www.naukri.com/job-listings-java-developer-aem-grazitti-interactive-panchkula-1-to-4-years-091226003079",
-    "source": "naukri",
-    "company": "Grazitti Interactive",
-    "location": "Panchkula",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "131026041633",
@@ -587,17 +332,8 @@
     "company": "Aqua Group",
     "location": "Coimbatore(Chettipalayam +2)",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "111126927957",
-    "title": "Secondary Engineer",
-    "url": "https://www.naukri.com/job-listings-secondary-engineer-hitachi-energy-india-limited-chennai-1-to-5-years-111126927957",
-    "source": "naukri",
-    "company": "Hitachi Energy",
-    "location": "Chennai",
-    "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "091226003716",
@@ -607,6 +343,7 @@
     "company": "Manatec Electronics",
     "location": "",
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
