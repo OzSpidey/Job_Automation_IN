@@ -12990,5 +12990,38 @@
     "queued_at": "2026-12-09T13:15:30.727576+00:00",
     "status": "applied",
     "applied_at": "2026-12-09T13:20:07.955099+00:00"
+  },
+  {
+    "job_id": "101226032290",
+    "title": "HCI Engineer",
+    "url": "https://www.naukri.com/job-listings-hci-engineer-hcl-infosystems-delhi-ncr-1-to-5-years-101226032290",
+    "source": "naukri",
+    "company": "HCL Infosystems",
+    "location": "Delhi / NCR",
+    "queued_at": "2026-12-10T13:15:18.644412+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-10T13:18:48.740613+00:00"
+  },
+  {
+    "job_id": "101226010457",
+    "title": "Walkin || Immediate Selection || C++ with Do178",
+    "url": "https://www.naukri.com/job-listings-walkin-immediate-selection-c-with-do178-quest-global-bengaluru-1-to-5-years-101226010457",
+    "source": "naukri",
+    "company": "Quest Global",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-10T13:15:18.644412+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-10T13:20:14.154090+00:00"
+  },
+  {
+    "job_id": "101226011267",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-101226011267",
+    "source": "naukri",
+    "company": "Creative Hands HR",
+    "location": "Hyderabad, Chennai, Bengaluru",
+    "queued_at": "2026-12-10T13:15:18.644412+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-10T13:20:39.655391+00:00"
   }
 ]
