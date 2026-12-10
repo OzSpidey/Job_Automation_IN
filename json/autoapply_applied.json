@@ -13023,5 +13023,27 @@
     "queued_at": "2026-12-10T13:15:18.644412+00:00",
     "status": "applied",
     "applied_at": "2026-12-10T13:20:39.655391+00:00"
+  },
+  {
+    "job_id": "101226039526",
+    "title": "Hiring Python Developer For Thane location- Third Party payroll",
+    "url": "https://www.naukri.com/job-listings-hiring-python-developer-for-thane-location-third-party-payroll-adecco-india-thane-1-to-3-years-101226039526",
+    "source": "naukri",
+    "company": "Renewable energy",
+    "location": "Thane",
+    "queued_at": "2026-12-10T15:14:55.734803+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-10T15:17:02.480891+00:00"
+  },
+  {
+    "job_id": "101226502794",
+    "title": "ENGINEER",
+    "url": "https://www.naukri.com/job-listings-engineer-aaradhya-enviro-tech-vapi-0-to-3-years-101226502794",
+    "source": "naukri",
+    "company": "Aaradhya Enviro Tech",
+    "location": "Vapi",
+    "queued_at": "2026-12-10T15:14:55.734803+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-10T15:18:13.862870+00:00"
   }
 ]
