@@ -270,39 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "141226014536",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-impact-analytics-bengaluru-1-to-3-years-141226014536",
-    "source": "naukri",
-    "company": "Impact Analytics",
-    "location": "Hybrid - Bengaluru",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "141226012685",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-mumbai-all-areas-0-to-1-years-141226012685",
-    "source": "naukri",
-    "company": "Nxtwave Disruptive Technologies",
-    "location": "Mumbai (All Areas)",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "141226010104",
-    "title": "Reality Capture Engineer",
-    "url": "https://www.naukri.com/job-listings-reality-capture-engineer-vconstruct-pune-1-to-3-years-141226010104",
-    "source": "naukri",
-    "company": "Vconstruct",
-    "location": "Pune",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "141226000331",
     "title": "Full Stack Developer - Work From Home",
     "url": "https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331",
@@ -311,7 +278,7 @@
     "location": "Remote",
     "queued_at": "2026-12-14T13:15:04.732772+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "121225025572",
@@ -322,6 +289,6 @@
     "location": "New Delhi",
     "queued_at": "2026-12-14T13:15:04.732772+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
