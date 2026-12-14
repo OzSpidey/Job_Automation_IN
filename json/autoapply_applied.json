@@ -13111,5 +13111,60 @@
     "queued_at": "2026-12-14T11:15:12.719702+00:00",
     "status": "applied",
     "applied_at": "2026-12-14T11:17:45.068425+00:00"
+  },
+  {
+    "job_id": "141226021391",
+    "title": "IT Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-it-full-stack-developer-orient-exchange-and-financial-services-bengaluru-1-to-3-years-141226021391",
+    "source": "naukri",
+    "company": "Orient Exchange And Financial Services",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-14T13:15:04.732772+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-14T13:16:26.314006+00:00"
+  },
+  {
+    "job_id": "141226023026",
+    "title": "Rectification Engineer",
+    "url": "https://www.naukri.com/job-listings-rectification-engineer-genius-consultants-bhiwandi-0-to-2-years-141226023026",
+    "source": "naukri",
+    "company": "Genius HRTech",
+    "location": "Bhiwandi",
+    "queued_at": "2026-12-14T13:15:04.732772+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-14T13:16:35.879392+00:00"
+  },
+  {
+    "job_id": "141226023683",
+    "title": "Analyst - Deals Desk (Metals & Minerals)",
+    "url": "https://www.naukri.com/job-listings-analyst-deals-desk-metals-minerals-trafigura-mumbai-0-to-5-years-141226023683",
+    "source": "naukri",
+    "company": "Trafigura",
+    "location": "Mumbai",
+    "queued_at": "2026-12-14T13:15:04.732772+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-14T13:16:45.578758+00:00"
+  },
+  {
+    "job_id": "141226020205",
+    "title": "Forward Deployed Engineer",
+    "url": "https://www.naukri.com/job-listings-forward-deployed-engineer-highradius-hyderabad-bengaluru-1-to-4-years-141226020205",
+    "source": "naukri",
+    "company": "Highradius",
+    "location": "Hyderabad, Bengaluru",
+    "queued_at": "2026-12-14T13:15:04.732772+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-14T13:16:55.411391+00:00"
+  },
+  {
+    "job_id": "141226916945",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-forward-eye-technologies-noida-1-to-3-years-141226916945",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Noida",
+    "queued_at": "2026-12-14T13:15:04.732772+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-14T13:17:05.082325+00:00"
   }
 ]
