@@ -1,27 +1,5 @@
 [
   {
-    "job_id": "121225025572",
-    "title": "Engineer - ITAV (Third Party Payroll)",
-    "url": "https://www.naukri.com/job-listings-engineer-itav-third-party-payroll-intertek-new-delhi-1-to-3-years-121225025572",
-    "source": "naukri",
-    "company": "Intertek",
-    "location": "New Delhi",
-    "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "141226000331",
-    "title": "Full Stack Developer - Work From Home",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-work-from-home-sataware-technologies-bengaluru-0-to-2-years-141226000331",
-    "source": "naukri",
-    "company": "Sataware Technologies",
-    "location": "Remote",
-    "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -299,17 +277,8 @@
     "company": "Impact Analytics",
     "location": "Hybrid - Bengaluru",
     "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226916156",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-shashwath-solution-noida-0-to-1-years-141226916156",
-    "source": "naukri",
-    "company": "Shashwath Solution",
-    "location": "Noida",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "141226012685",
@@ -319,27 +288,8 @@
     "company": "Nxtwave Disruptive Technologies",
     "location": "Mumbai (All Areas)",
     "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501306",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-awl-agri-business-limited-mundra-1-to-6-years-141226501306",
-    "source": "naukri",
-    "company": "AWL Agri Business Limited",
-    "location": "Mundra",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501231",
-    "title": "Principal Engineer - Waranty engineering",
-    "url": "https://www.naukri.com/job-listings-principal-engineer-waranty-engineering-visteon-automotive-india-private-limited-chennai-1-to-6-years-141226501231",
-    "source": "naukri",
-    "company": "Visteon",
-    "location": "Chennai",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "141226010104",
@@ -349,76 +299,7 @@
     "company": "Vconstruct",
     "location": "Pune",
     "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501305",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-awl-agri-business-limited-nazira-1-to-6-years-141226501305",
-    "source": "naukri",
-    "company": "AWL Agri Business Limited",
-    "location": "Nazira",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501251",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-awl-agri-business-limited-mundra-1-to-6-years-141226501251",
-    "source": "naukri",
-    "company": "AWL Agri Business Limited",
-    "location": "Mundra",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501233",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-latentview-panipat-yamunanagar-faridabad-sonipat-gurugram-hisar-1-to-3-years-141226501233",
-    "source": "naukri",
-    "company": "LatentView",
-    "location": "Panipat, Yamunanagar, Faridabad, Sonipat, Gurugram, Hisar",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226501000",
-    "title": "developer",
-    "url": "https://www.naukri.com/job-listings-developer-roboclick-infotech-pvt-ltd-hyderabad-1-to-2-years-141226501000",
-    "source": "naukri",
-    "company": "Roboclick",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226500999",
-    "title": "developer",
-    "url": "https://www.naukri.com/job-listings-developer-roboclick-infotech-pvt-ltd-hyderabad-1-to-2-years-141226500999",
-    "source": "naukri",
-    "company": "Roboclick",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226001254",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-info-edge-ahmedabad-0-to-5-years-141226001254",
-    "source": "naukri",
-    "company": "Info Edge",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226000092",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-info-edge-ahmedabad-0-to-5-years-141226000092",
-    "source": "naukri",
-    "company": "Info Edge",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-14T11:15:12.719702+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
