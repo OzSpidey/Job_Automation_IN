@@ -270,16 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "141226008286",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-141226008286",
-    "source": "naukri",
-    "company": "Google",
-    "location": "Delhi / NCR",
-    "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "121225025572",
     "title": "Engineer - ITAV (Third Party Payroll)",
     "url": "https://www.naukri.com/job-listings-engineer-itav-third-party-payroll-intertek-new-delhi-1-to-3-years-121225025572",
@@ -287,27 +277,8 @@
     "company": "Intertek",
     "location": "New Delhi",
     "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226002330",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-141226002330",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "141226002337",
-    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-    "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-141226002337",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "141226000331",
@@ -317,6 +288,7 @@
     "company": "Sataware Technologies",
     "location": "Remote",
     "queued_at": "2026-12-14T07:15:28.076952+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
