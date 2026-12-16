@@ -270,96 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "161226503581",
-    "title": "Software Engineer - AI Labs",
-    "url": "https://www.naukri.com/job-listings-software-engineer-ai-labs-seclore-technology-pvt-ltd-mumbai-0-to-3-years-161226503581",
-    "source": "naukri",
-    "company": "Seclore",
-    "location": "Mumbai",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226027945",
-    "title": "Urgent requirement For Software Developer -Fresher",
-    "url": "https://www.naukri.com/job-listings-urgent-requirement-for-software-developer-fresher-z-tech-solutions-chennai-0-to-1-years-161226027945",
-    "source": "naukri",
-    "company": "Z Tech Solutions",
-    "location": "Chennai(Vadapalani)",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226503358",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-zil-money-zil-bank-corporations-malappuram-1-to-4-years-161226503358",
-    "source": "naukri",
-    "company": "Zil Money / Zil Bank Corporations",
-    "location": "Malappuram",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226030973",
-    "title": "Biomedical PM Service Engineer - Freshers",
-    "url": "https://www.naukri.com/job-listings-biomedical-pm-service-engineer-freshers-ababil-healthcare-kalburagi-hubballi-hyderabad-0-to-1-years-161226030973",
-    "source": "naukri",
-    "company": "Ababil Healthcare",
-    "location": "Kalburagi, Hubballi, Hyderabad",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226932532",
-    "title": "Palantir Developer",
-    "url": "https://www.naukri.com/job-listings-palantir-developer-techstar-software-development-india-pvt-ltd-hyderabad-0-to-5-years-161226932532",
-    "source": "naukri",
-    "company": "Techstar Group",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226503549",
-    "title": "Unreal Engine Developer",
-    "url": "https://www.naukri.com/job-listings-unreal-engine-developer-syskode-technologies-remote-1-to-4-years-161226503549",
-    "source": "naukri",
-    "company": "Syskode Technologies",
-    "location": "Remote",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226028652",
-    "title": "Cashiering Analyst",
-    "url": "https://www.naukri.com/job-listings-cashiering-analyst-crane-consulting-and-outsourcing-bengaluru-0-to-2-years-161226028652",
-    "source": "naukri",
-    "company": "Crane Consulting And Outsourcing",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501212",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-akamai-technologies-new-delhi-bengaluru-0-to-4-years-161226501212",
-    "source": "naukri",
-    "company": "Akamai",
-    "location": "New Delhi, Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226021121",
-    "title": "Full Stack Developer-Utrade Solutions-Mohali( Onsite )",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-utrade-solutions-mohali-onsite-share-india-securities-mohali-1-to-5-years-161226021121",
-    "source": "naukri",
-    "company": "Share India Securities",
-    "location": "Mohali",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "161226017332",
     "title": "Full-stack Developer",
     "url": "https://www.naukri.com/job-listings-full-stack-developer-tapza-technologies-kondapur-1-to-3-years-161226017332",
@@ -367,217 +277,8 @@
     "company": "Tapza Technologies",
     "location": "Kondapur",
     "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501499",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-internet-soft-pune-1-to-2-years-161226501499",
-    "source": "naukri",
-    "company": "Internet Soft",
-    "location": "Pune",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500893",
-    "title": "Python Developer",
-    "url": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-161226500893",
-    "source": "naukri",
-    "company": "Knowledgesprint Technologies",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500199",
-    "title": "Associate Software developer",
-    "url": "https://www.naukri.com/job-listings-associate-software-developer-crisil-mumbai-0-to-1-years-161226500199",
-    "source": "naukri",
-    "company": "Crisil",
-    "location": "Mumbai",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226502467",
-    "title": "System Software Engineer",
-    "url": "https://www.naukri.com/job-listings-system-software-engineer-hewlett-packard-enterprise-bengaluru-0-to-2-years-161226502467",
-    "source": "naukri",
-    "company": "Hewlett Packard Enterprise",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226924679",
-    "title": "Engineer- Civils (Rail)",
-    "url": "https://www.naukri.com/job-listings-engineer-civils-rail-aecom-india-private-limited-bengaluru-1-to-6-years-161226924679",
-    "source": "naukri",
-    "company": "AECOM",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226502531",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-161226502531",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501666",
-    "title": "Developer Software",
-    "url": "https://www.naukri.com/job-listings-developer-software-empower-bengaluru-1-to-7-years-161226501666",
-    "source": "naukri",
-    "company": "Empower",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501036",
-    "title": "End User Engineer",
-    "url": "https://www.naukri.com/job-listings-end-user-engineer-team-computers-pvt-ltd-gurugram-1-to-6-years-161226501036",
-    "source": "naukri",
-    "company": "Team Computers",
-    "location": "Gurugram",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500896",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-161226500896",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500668",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-millennium-technologies-mumbai-1-to-4-years-161226500668",
-    "source": "naukri",
-    "company": "Millennium Technologies",
-    "location": "Mumbai",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500202",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-nsh-freighters-ghaziabad-1-to-4-years-161226500202",
-    "source": "naukri",
-    "company": "Nsh Freighters",
-    "location": "Ghaziabad",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226502352",
-    "title": "Controllership Analyst",
-    "url": "https://www.naukri.com/job-listings-controllership-analyst-ameriprise-financial-noida-1-to-3-years-161226502352",
-    "source": "naukri",
-    "company": "Ameriprise Financial",
-    "location": "Noida",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226502096",
-    "title": "Cart Developer",
-    "url": "https://www.naukri.com/job-listings-cart-developer-rgb-webtech-chandigarh-1-to-3-years-161226502096",
-    "source": "naukri",
-    "company": "RGB Webtech",
-    "location": "Chandigarh",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501291",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-nab-gurugram-1-to-6-years-161226501291",
-    "source": "naukri",
-    "company": "National Australia Bank (NAB)",
-    "location": "Gurugram",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226501107",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-pune-1-to-5-years-161226501107",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Pune",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226502201",
-    "title": "Controllership Analyst",
-    "url": "https://www.naukri.com/job-listings-controllership-analyst-ameriprise-financial-gurugram-1-to-3-years-161226502201",
-    "source": "naukri",
-    "company": "Ameriprise Financial",
-    "location": "Gurugram",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500419",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-priyam-infosystems-pvt-ltd-jaipur-1-to-6-years-161226500419",
-    "source": "naukri",
-    "company": "Priyam Infosystems",
-    "location": "Jaipur",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500412",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bengaluru-1-to-5-years-161226500412",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500330",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bengaluru-1-to-5-years-161226500330",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226500245",
-    "title": "OpenText AppWorks Developer",
-    "url": "https://www.naukri.com/job-listings-opentext-appworks-developer-adnate-it-solutions-jaipur-1-to-4-years-161226500245",
-    "source": "naukri",
-    "company": "Adnate It Solutions",
-    "location": "Jaipur",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226915225",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-capgemini-technology-services-india-limited-pune-0-to-5-years-161226915225",
-    "source": "naukri",
-    "company": "Capgemini",
-    "location": "Pune",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "151226032230",
@@ -587,17 +288,8 @@
     "company": "Emerson",
     "location": "Bengaluru(BTM Layout)",
     "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "161226915224",
-    "title": "Senior Software Engineer",
-    "url": "https://www.naukri.com/job-listings-senior-software-engineer-capgemini-technology-services-india-limited-bengaluru-1-to-6-years-161226915224",
-    "source": "naukri",
-    "company": "Capgemini",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "161226013914",
@@ -607,7 +299,8 @@
     "company": "Career Vision Hr Consultancy",
     "location": "Mumbai (All Areas)",
     "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "161226013244",
@@ -617,6 +310,7 @@
     "company": "Sakon",
     "location": "",
     "queued_at": "2026-12-16T13:15:24.349080+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
