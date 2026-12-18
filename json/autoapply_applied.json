@@ -13243,5 +13243,49 @@
     "queued_at": "2026-12-16T13:15:24.349080+00:00",
     "status": "applied",
     "applied_at": "2026-12-16T13:19:33.361527+00:00"
+  },
+  {
+    "job_id": "181226921369",
+    "title": "Gainsight Engineer",
+    "url": "https://www.naukri.com/job-listings-gainsight-engineer-commvault-systems-india-private-limited-bengaluru-1-to-3-years-181226921369",
+    "source": "naukri",
+    "company": "Commvault",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-18T15:17:43.669942+00:00"
+  },
+  {
+    "job_id": "181226021957",
+    "title": "Business Analyst",
+    "url": "https://www.naukri.com/job-listings-business-analyst-emkay-mumbai-all-areas-1-to-6-years-181226021957",
+    "source": "naukri",
+    "company": "Emkay",
+    "location": "Mumbai (All Areas)",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-18T15:18:16.239945+00:00"
+  },
+  {
+    "job_id": "181226913901",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-jones-lang-lasalle-property-consultants-india-pv-t-ltd-bengaluru-0-to-5-years-181226913901",
+    "source": "naukri",
+    "company": "Jones Lang LaSalle Property Consultants (India) Pv t. Ltd.",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-18T15:19:52.311011+00:00"
+  },
+  {
+    "job_id": "181226020613",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-pimpri-chinchwad-pune-0-to-2-years-181226020613",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Pimpri-Chinchwad, Pune",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-18T15:20:02.099935+00:00"
   }
 ]
