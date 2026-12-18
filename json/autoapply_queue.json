@@ -268,5 +268,415 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "181226505211",
+    "title": "Frontend Developer",
+    "url": "https://www.naukri.com/job-listings-frontend-developer-ue-developer-remote-0-to-3-years-181226505211",
+    "source": "naukri",
+    "company": "UE Developer",
+    "location": "Remote",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226506673",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-g-r-infraprojects-limited-bhopal-gwalior-indore-jabalpur-ujjain-1-to-3-years-181226506673",
+    "source": "naukri",
+    "company": "G R Infraprojects",
+    "location": "Bhopal, Gwalior, Indore, Jabalpur, Ujjain",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226506642",
+    "title": "Engineer -Layered Cell",
+    "url": "https://www.naukri.com/job-listings-engineer-layered-cell-e-trnl-energy-bengaluru-0-to-1-years-181226506642",
+    "source": "naukri",
+    "company": "E-trnl Energy",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226506115",
+    "title": "Mlops Engineer",
+    "url": "https://www.naukri.com/job-listings-mlops-engineer-clifyx-technology-bengaluru-1-to-4-years-181226506115",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505962",
+    "title": "SAM Engineer",
+    "url": "https://www.naukri.com/job-listings-sam-engineer-clifyx-technology-mumbai-1-to-4-years-181226505962",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505763",
+    "title": "Nexthink Engineer",
+    "url": "https://www.naukri.com/job-listings-nexthink-engineer-clifyx-technology-mumbai-0-to-2-years-181226505763",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505758",
+    "title": "TRUIST_Network Engineer",
+    "url": "https://www.naukri.com/job-listings-truist-network-engineer-clifyx-technology-mumbai-1-to-4-years-181226505758",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505660",
+    "title": "PSA Engineer Generation",
+    "url": "https://www.naukri.com/job-listings-psa-engineer-generation-clifyx-technology-mumbai-1-to-4-years-181226505660",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505248",
+    "title": "Engineers",
+    "url": "https://www.naukri.com/job-listings-engineers-polmon-instruments-pvt-ltd-hyderabad-1-to-7-years-181226505248",
+    "source": "naukri",
+    "company": "Polmon Instruments",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226921746",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-capgemini-technology-services-india-limited-pune-0-to-5-years-181226921746",
+    "source": "naukri",
+    "company": "Capgemini",
+    "location": "Pune",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502199",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-yoctotta-softwares-bhubaneswar-0-to-3-years-181226502199",
+    "source": "naukri",
+    "company": "Yoctotta Softwares",
+    "location": "Bhubaneswar",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502470",
+    "title": "Software Engineer - AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-lightmetrics-bengaluru-0-to-3-years-181226502470",
+    "source": "naukri",
+    "company": "Lightmetrics",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226027015",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ashwini-group-of-hospitals-bhubaneswar-cuttack-0-to-4-years-181226027015",
+    "source": "naukri",
+    "company": "Ashwini Group Of Hospitals",
+    "location": "Bhubaneswar, Cuttack",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226501200",
+    "title": "Frontend Developer",
+    "url": "https://www.naukri.com/job-listings-frontend-developer-ue-developer-new-delhi-0-to-3-years-181226501200",
+    "source": "naukri",
+    "company": "UE Developer",
+    "location": "New Delhi",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226501213",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-amlgo-labs-gurugram-0-to-1-years-181226501213",
+    "source": "naukri",
+    "company": "Amlgo Labs",
+    "location": "Gurugram",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505088",
+    "title": "ATT-Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-att-full-stack-developer-clifyx-technology-mumbai-1-to-4-years-181226505088",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226921369",
+    "title": "Gainsight Engineer",
+    "url": "https://www.naukri.com/job-listings-gainsight-engineer-commvault-systems-india-private-limited-bengaluru-1-to-3-years-181226921369",
+    "source": "naukri",
+    "company": "Commvault",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226504955",
+    "title": "Jr. Service Engineer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-jr-service-engineer-fresher-airkom-agencies-india-private-limited-vapi-0-to-2-years-181226504955",
+    "source": "naukri",
+    "company": "Airkom Agencies",
+    "location": "Vapi",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226504954",
+    "title": "Jr. Service Engineer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-jr-service-engineer-fresher-airkom-agencies-india-private-limited-coimbatore-0-to-2-years-181226504954",
+    "source": "naukri",
+    "company": "Airkom Agencies",
+    "location": "Coimbatore",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226504953",
+    "title": "Jr. Service Engineer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-jr-service-engineer-fresher-airkom-agencies-india-private-limited-pune-0-to-2-years-181226504953",
+    "source": "naukri",
+    "company": "Airkom Agencies",
+    "location": "Pune",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226504952",
+    "title": "Jr. Service Engineer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-jr-service-engineer-fresher-airkom-agencies-india-private-limited-nashik-0-to-2-years-181226504952",
+    "source": "naukri",
+    "company": "Airkom Agencies",
+    "location": "Nashik",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226504951",
+    "title": "Jr. Service Engineer (Fresher)",
+    "url": "https://www.naukri.com/job-listings-jr-service-engineer-fresher-airkom-agencies-india-private-limited-mumbai-0-to-2-years-181226504951",
+    "source": "naukri",
+    "company": "Airkom Agencies",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226021957",
+    "title": "Business Analyst",
+    "url": "https://www.naukri.com/job-listings-business-analyst-emkay-mumbai-all-areas-1-to-6-years-181226021957",
+    "source": "naukri",
+    "company": "Emkay",
+    "location": "Mumbai (All Areas)",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226021143",
+    "title": "Derivatives Trader",
+    "url": "https://www.naukri.com/job-listings-derivatives-trader-mansukh-securities-and-finance-new-delhi-0-to-4-years-181226021143",
+    "source": "naukri",
+    "company": "Mansukh Securities And Finance",
+    "location": "New Delhi(Pandav Nagar +1)",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226505107",
+    "title": "DBT Developer",
+    "url": "https://www.naukri.com/job-listings-dbt-developer-clifyx-technology-mumbai-0-to-2-years-181226505107",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502757",
+    "title": "Analyst BFSI",
+    "url": "https://www.naukri.com/job-listings-analyst-bfsi-anaptyss-noida-0-to-3-years-181226502757",
+    "source": "naukri",
+    "company": "Anaptyss",
+    "location": "Noida",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502711",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-pune-0-to-4-years-181226502711",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Pune",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226501617",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-savista-noida-1-to-6-years-181226501617",
+    "source": "naukri",
+    "company": "Savista",
+    "location": "Noida",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226501540",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bengaluru-1-to-2-years-181226501540",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226500864",
+    "title": "Decision Analyst",
+    "url": "https://www.naukri.com/job-listings-decision-analyst-wyeth-gurugram-1-to-6-years-181226500864",
+    "source": "naukri",
+    "company": "Nestle",
+    "location": "Gurugram",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226503864",
+    "title": "PBI Analyst",
+    "url": "https://www.naukri.com/job-listings-pbi-analyst-clifyx-technology-mumbai-1-to-3-years-181226503864",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226503458",
+    "title": "Goldman_Actuate Developers",
+    "url": "https://www.naukri.com/job-listings-goldman-actuate-developers-clifyx-technology-mumbai-1-to-4-years-181226503458",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226503279",
+    "title": "Developers with Expertise on Fiserv Velocity_TFCU",
+    "url": "https://www.naukri.com/job-listings-developers-with-expertise-on-fiserv-velocity-tfcu-clifyx-technology-mumbai-1-to-4-years-181226503279",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502944",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-clifyx-technology-mumbai-1-to-4-years-181226502944",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502940",
+    "title": "Amazon Connect Developer",
+    "url": "https://www.naukri.com/job-listings-amazon-connect-developer-clifyx-technology-mumbai-1-to-4-years-181226502940",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502939",
+    "title": "Algorithmic Trading Developer",
+    "url": "https://www.naukri.com/job-listings-algorithmic-trading-developer-clifyx-technology-mumbai-1-to-5-years-181226502939",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226502812",
+    "title": "CyberSec_Service Now Developer",
+    "url": "https://www.naukri.com/job-listings-cybersec-service-now-developer-clifyx-technology-mumbai-1-to-4-years-181226502812",
+    "source": "naukri",
+    "company": "Clifyx Technology",
+    "location": "Mumbai",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226501539",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-181226501539",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226025000",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-ascend-capital-jaipur-1-to-3-years-181226025000",
+    "source": "naukri",
+    "company": "Ascend Capital",
+    "location": "Jaipur",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226913901",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-jones-lang-lasalle-property-consultants-india-pv-t-ltd-bengaluru-0-to-5-years-181226913901",
+    "source": "naukri",
+    "company": "Jones Lang LaSalle Property Consultants (India) Pv t. Ltd.",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226020613",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-eclerx-pimpri-chinchwad-pune-0-to-2-years-181226020613",
+    "source": "naukri",
+    "company": "eClerx",
+    "location": "Pimpri-Chinchwad, Pune",
+    "queued_at": "2026-12-18T15:15:18.649551+00:00",
+    "status": "queued"
   }
 ]
