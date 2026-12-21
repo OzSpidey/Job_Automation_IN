@@ -270,156 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "211226504525",
-    "title": "Software Engineer - AI",
-    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-pune-0-to-7-years-211226504525",
-    "source": "naukri",
-    "company": "Barclays",
-    "location": "Pune",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226503610",
-    "title": "AI Software Engineer",
-    "url": "https://www.naukri.com/job-listings-ai-software-engineer-hitachi-solutions-chennai-0-to-2-years-211226503610",
-    "source": "naukri",
-    "company": "Hitachi Solutions",
-    "location": "Chennai",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504526",
-    "title": "Software Engineer - AI",
-    "url": "https://www.naukri.com/job-listings-software-engineer-ai-barclays-shared-services-bengaluru-1-to-7-years-211226504526",
-    "source": "naukri",
-    "company": "Barclays",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502595",
-    "title": "Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-cybertricks-media-new-delhi-1-to-6-years-211226502595",
-    "source": "naukri",
-    "company": "Cybertricks Media",
-    "location": "New Delhi",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502739",
-    "title": "C/C++ Developer & Trainer",
-    "url": "https://www.naukri.com/job-listings-c-c-developer-trainer-nex-g-exuberant-solutions-pvt-ltd-noida-1-to-5-years-211226502739",
-    "source": "naukri",
-    "company": "Nex G Exuberant",
-    "location": "Noida",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504897",
-    "title": "L1FM Engineer - TV",
-    "url": "https://www.naukri.com/job-listings-l1fm-engineer-tv-ericsson-india-global-services-pvt-ltd-noida-1-to-11-years-211226504897",
-    "source": "naukri",
-    "company": "Ericsson",
-    "location": "Noida",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504630",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-bengaluru-1-to-4-years-211226504630",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226503272",
-    "title": "DV Engineer",
-    "url": "https://www.naukri.com/job-listings-dv-engineer-quest-global-engineering-services-private-limited-bengaluru-0-to-5-years-211226503272",
-    "source": "naukri",
-    "company": "Quest Global",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502520",
-    "title": "LLM Engineer",
-    "url": "https://www.naukri.com/job-listings-llm-engineer-mindmapdigital-solutions-noida-1-to-4-years-211226502520",
-    "source": "naukri",
-    "company": "Mindmapdigital Solutions",
-    "location": "Noida",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502374",
-    "title": "NX Engineer Proficiency P2",
-    "url": "https://www.naukri.com/job-listings-nx-engineer-proficiency-p2-quest-global-engineering-services-private-limited-bengaluru-0-to-5-years-211226502374",
-    "source": "naukri",
-    "company": "Quest Global",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502373",
-    "title": "NX Engineer",
-    "url": "https://www.naukri.com/job-listings-nx-engineer-quest-global-engineering-services-private-limited-bengaluru-0-to-5-years-211226502373",
-    "source": "naukri",
-    "company": "Quest Global",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226501525",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-genesys-academy-of-computer-science-puducherry-1-to-4-years-211226501525",
-    "source": "naukri",
-    "company": "Genesys Academy Of Computer Science",
-    "location": "Puducherry",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226505511",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-ernst-young-mumbai-1-to-6-years-211226505511",
-    "source": "naukri",
-    "company": "EY",
-    "location": "Mumbai",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504631",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-211226504631",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504529",
-    "title": "Analyst - PC & FC Casablanca FGAAP",
-    "url": "https://www.naukri.com/job-listings-analyst-pc-fc-casablanca-fgaap-barclays-shared-services-chennai-0-to-8-years-211226504529",
-    "source": "naukri",
-    "company": "Barclays",
-    "location": "Chennai",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "211226018411",
     "title": "Analyst",
     "url": "https://www.naukri.com/job-listings-analyst-marsh-mclennan-gurugram-0-to-2-years-211226018411",
@@ -427,77 +277,8 @@
     "company": "Marsh McLennan",
     "location": "Hybrid - Gurugram",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226504629",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-hyderabad-1-to-4-years-211226504629",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226502597",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-bengaluru-1-to-5-years-211226502597",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Hyderabad, Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226916074",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-211226916074",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226916478",
-    "title": "AI Native Software Engineer",
-    "url": "https://www.naukri.com/job-listings-ai-native-software-engineer-accenture-solutions-pvt-ltd-bengaluru-1-to-6-years-211226916478",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226916494",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-pune-1-to-6-years-211226916494",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Pune",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226916695",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-pune-1-to-6-years-211226916695",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Pune",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226009022",
-    "title": "Software Development Engineer",
-    "url": "https://www.naukri.com/job-listings-software-development-engineer-ivy-homes-bengaluru-0-to-1-years-211226009022",
-    "source": "naukri",
-    "company": "Ivy Homes",
-    "location": "Bengaluru(Richmond Road)",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "211226014557",
@@ -507,7 +288,8 @@
     "company": "Randstad",
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "211226014556",
@@ -517,7 +299,8 @@
     "company": "Randstad",
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "211226014548",
@@ -527,7 +310,8 @@
     "company": "Randstad",
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "211226014541",
@@ -537,37 +321,8 @@
     "company": "Randstad",
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226003967",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-211226003967",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226004039",
-    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-    "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-211226004039",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Thane, Navi Mumbai, Mumbai (All Areas)",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "211226003909",
-    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-    "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-5-years-211226003909",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "211226002000",
@@ -577,6 +332,7 @@
     "company": "Hdfc Bank",
     "location": "Nagpur",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
