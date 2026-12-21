@@ -278,7 +278,7 @@
     "location": "Hybrid - Gurugram",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "211226014557",
@@ -289,7 +289,7 @@
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "211226014556",
@@ -300,7 +300,7 @@
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "211226014548",
@@ -311,7 +311,7 @@
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "211226014541",
@@ -322,7 +322,7 @@
     "location": "Bengaluru",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "211226002000",
@@ -333,6 +333,6 @@
     "location": "Nagpur",
     "queued_at": "2026-12-21T13:15:33.334557+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
