@@ -270,28 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "221226019087",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-emp-monitor-bengaluru-0-to-1-years-221226019087",
-    "source": "naukri",
-    "company": "EMP Monitor",
-    "location": "Bengaluru(Koramangala)",
-    "queued_at": "2026-12-22T09:15:34.886190+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "221226022542",
-    "title": "Software Development Engineer",
-    "url": "https://www.naukri.com/job-listings-software-development-engineer-test-company-indore-0-to-2-years-221226022542",
-    "source": "naukri",
-    "company": "Test Company",
-    "location": "Indore",
-    "queued_at": "2026-12-22T09:15:34.886190+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "241126016236",
     "title": "Software Engineer ( Fresher)",
     "url": "https://www.naukri.com/job-listings-software-engineer-fresher-tvm-infotech-chennai-0-to-1-years-241126016236",
@@ -300,7 +278,7 @@
     "location": "Chennai",
     "queued_at": "2026-12-22T11:15:17.108641+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "221226023871",
@@ -311,7 +289,7 @@
     "location": "Indore",
     "queued_at": "2026-12-22T11:15:17.108641+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "221226023920",
@@ -322,327 +300,7 @@
     "location": "Hyderabad",
     "queued_at": "2026-12-22T11:15:17.108641+00:00",
     "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "221226030076",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-ibrowsejobs-technologies-bengaluru-0-to-5-years-221226030076",
-    "source": "naukri",
-    "company": "Ibrowsejobs Technologies",
-    "location": "Remote",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226028546",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-221226028546",
-    "source": "naukri",
-    "company": "Google",
-    "location": "Delhi / NCR",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226028575",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-wtm-it-limited-indore-0-to-2-years-221226028575",
-    "source": "naukri",
-    "company": "WTM It Limited",
-    "location": "Indore",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226504199",
-    "title": "End User Engineer",
-    "url": "https://www.naukri.com/job-listings-end-user-engineer-team-computers-pvt-ltd-chennai-1-to-3-years-221226504199",
-    "source": "naukri",
-    "company": "Team Computers",
-    "location": "Chennai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226503525",
-    "title": "Software Engineer/Developer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-developer-dash-dynamic-pvt-ltd-new-delhi-1-to-2-years-221226503525",
-    "source": "naukri",
-    "company": "Dash Dynamic",
-    "location": "New Delhi",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226504064",
-    "title": "IRM-Analyst-RMCC",
-    "url": "https://www.naukri.com/job-listings-irm-analyst-rmcc-hdfc-bank-limited-nagpur-0-to-1-years-221226504064",
-    "source": "naukri",
-    "company": "Hdfc Bank",
-    "location": "Nagpur",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226504059",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-ernst-young-mumbai-0-to-1-years-221226504059",
-    "source": "naukri",
-    "company": "EY",
-    "location": "Mumbai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226031254",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-eclerx-mumbai-0-to-2-years-221226031254",
-    "source": "naukri",
-    "company": "eClerx",
-    "location": "Mumbai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502229",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-thirsty-crowz-viluppuram-0-to-1-years-221226502229",
-    "source": "naukri",
-    "company": "Thirsty Crowz",
-    "location": "Viluppuram",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502880",
-    "title": "FULL STACK DEVELOPER",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-cuvasol-technologies-bengaluru-1-to-2-years-221226502880",
-    "source": "naukri",
-    "company": "Cuvasol Technologies",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501702",
-    "title": "Java Developers",
-    "url": "https://www.naukri.com/job-listings-java-developers-aegis-softwares-kochi-kolkata-udaipur-nagpur-nashik-pune-kozhikode-ahmedabad-vadodara-1-to-2-years-221226501702",
-    "source": "naukri",
-    "company": "Aegis Software",
-    "location": "Kochi, Kolkata, Udaipur, Nagpur, Nashik, Pune, Kozhikode, Ahmedabad, Vadodara",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226500049",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-oramate-technology-chennai-0-to-2-years-221226500049",
-    "source": "naukri",
-    "company": "Oramate Technology",
-    "location": "Chennai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226503255",
-    "title": "Engineer - Target India",
-    "url": "https://www.naukri.com/job-listings-engineer-target-india-target-bengaluru-1-to-6-years-221226503255",
-    "source": "naukri",
-    "company": "Target",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502981",
-    "title": "BESS Engineer",
-    "url": "https://www.naukri.com/job-listings-bess-engineer-dexler-energy-pvt-ltd-bengaluru-1-to-2-years-221226502981",
-    "source": "naukri",
-    "company": "Dexler Energy",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502570",
-    "title": "Engineer MPC ( 83133778 )",
-    "url": "https://www.naukri.com/job-listings-engineer-mpc-83133778-reliance-retail-jamnagar-1-to-3-years-221226502570",
-    "source": "naukri",
-    "company": "Reliance Retail",
-    "location": "Jamnagar",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502135",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-liquify-ahmedabad-1-to-4-years-221226502135",
-    "source": "naukri",
-    "company": "Liquify",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502134",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-brickworks-analytics-bengaluru-1-to-2-years-221226502134",
-    "source": "naukri",
-    "company": "Brickworks Analytics",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501997",
-    "title": "System Engineer ( Fresher)",
-    "url": "https://www.naukri.com/job-listings-system-engineer-fresher-ndimensionz-kochi-1-to-6-years-221226501997",
-    "source": "naukri",
-    "company": "Ndimensionz Solutions",
-    "location": "Kochi",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501439",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-awl-agri-business-limited-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-1-to-6-years-221226501439",
-    "source": "naukri",
-    "company": "AWL Agri Business Limited",
-    "location": "Mumbai, Nagpur, Thane, Nashik, Pune, Chhatrapati Sambhajinagar",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501132",
-    "title": "AI Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-ai-engineering-professional-techextensor-hybrid-0-to-1-years-221226501132",
-    "source": "naukri",
-    "company": "Techextensor",
-    "location": "Hybrid - Hybrid",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226500482",
-    "title": "Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-engineering-professional-gna-university-phagwara-0-to-4-years-221226500482",
-    "source": "naukri",
-    "company": "GNA University",
-    "location": "Phagwara",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226500478",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-awl-agri-business-limited-mundra-0-to-6-years-221226500478",
-    "source": "naukri",
-    "company": "AWL Agri Business Limited",
-    "location": "Mundra",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502565",
-    "title": "FP&A - Analyst",
-    "url": "https://www.naukri.com/job-listings-fp-a-analyst-sun-pharma-industries-mumbai-1-to-2-years-221226502565",
-    "source": "naukri",
-    "company": "Sun Pharma",
-    "location": "Mumbai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502325",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-eclerx-services-ltd-mumbai-0-to-2-years-221226502325",
-    "source": "naukri",
-    "company": "eClerx",
-    "location": "Mumbai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501690",
-    "title": "Dynamics CRM Developers",
-    "url": "https://www.naukri.com/job-listings-dynamics-crm-developers-aegis-softwares-kochi-udaipur-kolkata-nagpur-nashik-pune-kozhikode-ahmedabad-vadodara-1-to-4-years-221226501690",
-    "source": "naukri",
-    "company": "Aegis Software",
-    "location": "Kochi, Udaipur, Kolkata, Nagpur, Nashik, Pune, Kozhikode, Ahmedabad, Vadodara",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501549",
-    "title": "Audience Developer - Studios",
-    "url": "https://www.naukri.com/job-listings-audience-developer-studios-whacked-out-media-hyderabad-1-to-4-years-221226501549",
-    "source": "naukri",
-    "company": "Whacked Out",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226501297",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-hyderabad-1-to-5-years-221226501297",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502328",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-ernst-young-pune-0-to-4-years-221226502328",
-    "source": "naukri",
-    "company": "EY",
-    "location": "Pune",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226500691",
-    "title": "Modem / 5G Firmware Engineer - L1,5G NR gNodeB Firmware - [ID 018]",
-    "url": "https://www.naukri.com/job-listings-modem-5g-firmware-engineer-l1-5g-nr-gnodeb-firmware-id-018-vitestork-consulting-private-limited-noida-1-to-8-years-221226500691",
-    "source": "naukri",
-    "company": "Vitestork Consulting",
-    "location": "Noida",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226500690",
-    "title": "Modem / 5G Firmware Engineer - L1,5G NR gNodeB Firmware - [ID 018]",
-    "url": "https://www.naukri.com/job-listings-modem-5g-firmware-engineer-l1-5g-nr-gnodeb-firmware-id-018-vitestork-consulting-private-limited-bengaluru-1-to-8-years-221226500690",
-    "source": "naukri",
-    "company": "Vitestork Consulting",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226502279",
-    "title": "Sr.Performance Test Engineer",
-    "url": "https://www.naukri.com/job-listings-sr-performance-test-engineer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-221226502279",
-    "source": "naukri",
-    "company": "Knowledgesprint Technologies",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226914423",
-    "title": "Python / AI developer",
-    "url": "https://www.naukri.com/job-listings-python-ai-developer-ford-motor-private-limited-chennai-1-to-3-years-221226914423",
-    "source": "naukri",
-    "company": "Ford Business Solutions",
-    "location": "Chennai",
-    "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
+    "attempts": 2
   },
   {
     "job_id": "221226014323",
@@ -652,7 +310,8 @@
     "company": "HCLS",
     "location": "Pune, Bengaluru, Mumbai (All Areas)",
     "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "221226015856",
@@ -662,6 +321,7 @@
     "company": "Catalysts Bio Technologies",
     "location": "Hyderabad",
     "queued_at": "2026-12-22T13:15:15.135077+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
