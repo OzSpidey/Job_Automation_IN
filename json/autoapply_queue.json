@@ -278,7 +278,7 @@
     "location": "Pune, Bengaluru, Mumbai (All Areas)",
     "queued_at": "2026-12-22T07:15:29.999778+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "221226015856",
@@ -289,7 +289,7 @@
     "location": "Hyderabad",
     "queued_at": "2026-12-22T07:15:29.999778+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "221226019087",
@@ -299,7 +299,8 @@
     "company": "EMP Monitor",
     "location": "Bengaluru(Koramangala)",
     "queued_at": "2026-12-22T09:15:34.886190+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "221226022542",
@@ -309,16 +310,7 @@
     "company": "Test Company",
     "location": "Indore",
     "queued_at": "2026-12-22T09:15:34.886190+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "221226914423",
-    "title": "Python / AI developer",
-    "url": "https://www.naukri.com/job-listings-python-ai-developer-ford-motor-private-limited-chennai-1-to-3-years-221226914423",
-    "source": "naukri",
-    "company": "Ford Business Solutions",
-    "location": "Chennai",
-    "queued_at": "2026-12-22T09:15:34.886190+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
