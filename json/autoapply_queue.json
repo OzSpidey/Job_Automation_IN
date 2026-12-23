@@ -278,7 +278,7 @@
     "location": "New Delhi(Paschim Vihar)",
     "queued_at": "2026-12-23T05:15:06.389281+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "231226010653",
@@ -289,27 +289,7 @@
     "location": "Chhatrapati Sambhajinagar",
     "queued_at": "2026-12-23T05:15:06.389281+00:00",
     "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "231226912069",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-1-to-2-years-231226912069",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "231226016320",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-scout-incorporation-noida-delhi-ncr-1-to-5-years-231226016320",
-    "source": "naukri",
-    "company": "Scout Incorporation",
-    "location": "Hybrid - Noida, Delhi / NCR",
-    "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
+    "attempts": 2
   },
   {
     "job_id": "231226013958",
@@ -319,27 +299,8 @@
     "company": "Axat Technologies",
     "location": "Remote",
     "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "231226014750",
-    "title": "Python Software Developer",
-    "url": "https://www.naukri.com/job-listings-python-software-developer-mobitrail-mumbai-all-areas-0-to-2-years-231226014750",
-    "source": "naukri",
-    "company": "Mobitrail",
-    "location": "Mumbai (All Areas)",
-    "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "231226015639",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-scout-incorporation-noida-delhi-ncr-1-to-5-years-231226015639",
-    "source": "naukri",
-    "company": "Scout Incorporation",
-    "location": "Hybrid - Noida, Delhi / NCR",
-    "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "231226014823",
@@ -349,6 +310,7 @@
     "company": "Sagar Defence Engineering Limited",
     "location": "Pune(Chakan)",
     "queued_at": "2026-12-23T07:14:55.315210+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]

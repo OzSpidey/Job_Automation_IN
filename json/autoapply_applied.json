@@ -13419,5 +13419,38 @@
     "queued_at": "2026-12-23T03:15:22.441852+00:00",
     "status": "applied",
     "applied_at": "2026-12-23T03:16:16.889452+00:00"
+  },
+  {
+    "job_id": "231226016320",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-scout-incorporation-noida-delhi-ncr-1-to-5-years-231226016320",
+    "source": "naukri",
+    "company": "Scout Incorporation",
+    "location": "Hybrid - Noida, Delhi / NCR",
+    "queued_at": "2026-12-23T07:14:55.315210+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-23T07:30:21.739809+00:00"
+  },
+  {
+    "job_id": "231226014750",
+    "title": "Python Software Developer",
+    "url": "https://www.naukri.com/job-listings-python-software-developer-mobitrail-mumbai-all-areas-0-to-2-years-231226014750",
+    "source": "naukri",
+    "company": "Mobitrail",
+    "location": "Mumbai (All Areas)",
+    "queued_at": "2026-12-23T07:14:55.315210+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-23T07:30:42.881607+00:00"
+  },
+  {
+    "job_id": "231226015639",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-scout-incorporation-noida-delhi-ncr-1-to-5-years-231226015639",
+    "source": "naukri",
+    "company": "Scout Incorporation",
+    "location": "Hybrid - Noida, Delhi / NCR",
+    "queued_at": "2026-12-23T07:14:55.315210+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-23T07:30:52.815955+00:00"
   }
 ]
