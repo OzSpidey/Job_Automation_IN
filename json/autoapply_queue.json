@@ -277,7 +277,8 @@
     "company": "Complia Services",
     "location": "New Delhi(Paschim Vihar)",
     "queued_at": "2026-12-23T05:15:06.389281+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "231226010653",
@@ -287,6 +288,7 @@
     "company": "Exedy",
     "location": "Chhatrapati Sambhajinagar",
     "queued_at": "2026-12-23T05:15:06.389281+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
