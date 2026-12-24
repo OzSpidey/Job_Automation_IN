@@ -268,38 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "241226027753",
-    "title": "Urgent Opening | Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-urgent-opening-full-stack-developer-intlum-technology-kolkata-1-to-3-years-241226027753",
-    "source": "naukri",
-    "company": "Intlum Technology",
-    "location": "Kolkata",
-    "queued_at": "2026-12-24T15:15:31.044499+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "241226014294",
-    "title": "Prompt Engineer",
-    "url": "https://www.naukri.com/job-listings-prompt-engineer-futwork-mumbai-all-areas-1-to-3-years-241226014294",
-    "source": "naukri",
-    "company": "Futwork",
-    "location": "Mumbai (All Areas)",
-    "queued_at": "2026-12-24T15:15:31.044499+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "241226013835",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-pri-india-it-services-kochi-1-to-4-years-241226013835",
-    "source": "naukri",
-    "company": "PRI Global",
-    "location": "Hybrid - Kochi",
-    "queued_at": "2026-12-24T15:15:31.044499+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
