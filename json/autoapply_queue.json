@@ -268,5 +268,35 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "251226000978",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-251226000978",
+    "source": "naukri",
+    "company": "Google",
+    "location": "Delhi / NCR",
+    "queued_at": "2026-12-24T21:15:14.497021+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "251226000156",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-251226000156",
+    "source": "naukri",
+    "company": "Google",
+    "location": "Delhi / NCR",
+    "queued_at": "2026-12-24T21:15:14.497021+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "251226000270",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-anand-enterprises-pune-0-to-2-years-251226000270",
+    "source": "naukri",
+    "company": "Anand Enterprises",
+    "location": "Pune",
+    "queued_at": "2026-12-24T21:15:14.497021+00:00",
+    "status": "queued"
   }
 ]
