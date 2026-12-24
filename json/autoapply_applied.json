@@ -13485,5 +13485,49 @@
     "queued_at": "2026-12-24T03:15:09.170506+00:00",
     "status": "applied",
     "applied_at": "2026-12-24T03:16:15.530360+00:00"
+  },
+  {
+    "job_id": "241226016194",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-kavita-kaushik-ranchi-0-to-2-years-241226016194",
+    "source": "naukri",
+    "company": "Kavita Kaushik",
+    "location": "Ranchi(Namkum)",
+    "queued_at": "2026-12-24T13:15:23.805167+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-24T13:17:45.955542+00:00"
+  },
+  {
+    "job_id": "241226920942",
+    "title": "Senior Software Engineer",
+    "url": "https://www.naukri.com/job-listings-senior-software-engineer-bajaj-finance-limited-pune-0-to-2-years-241226920942",
+    "source": "naukri",
+    "company": "Bajaj Finance",
+    "location": "Pune",
+    "queued_at": "2026-12-24T13:15:23.805167+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-24T13:17:55.780075+00:00"
+  },
+  {
+    "job_id": "241226018260",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-talent-infotech-solutions-bengaluru-1-to-6-years-241226018260",
+    "source": "naukri",
+    "company": "Talent Infotech Solutions",
+    "location": "Remote",
+    "queued_at": "2026-12-24T13:15:23.805167+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-24T13:18:05.680086+00:00"
+  },
+  {
+    "job_id": "241226917709",
+    "title": "Geopolitical/OSINT Analyst",
+    "url": "https://www.naukri.com/job-listings-geopolitical-osint-analyst-s-p-capital-iq-india-pvt-ltd-bengaluru-0-to-2-years-241226917709",
+    "source": "naukri",
+    "company": "S&P Global Market Intelligence",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-24T13:15:23.805167+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-24T13:18:28.888126+00:00"
   }
 ]
