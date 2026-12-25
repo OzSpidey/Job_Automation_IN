@@ -268,26 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "291126001781",
-    "title": "Firmware Engineer Smart Metering & Cellular IoT",
-    "url": "https://www.naukri.com/job-listings-firmware-engineer-smart-metering-cellular-iot-mettsenia-solutions-bengaluru-0-to-2-years-291126001781",
-    "source": "naukri",
-    "company": "Mettsenia Solutions",
-    "location": "Bengaluru(Kanakpura Road)",
-    "queued_at": "2026-12-25T05:15:28.113655+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "251226008895",
-    "title": "Backend Developer",
-    "url": "https://www.naukri.com/job-listings-backend-developer-movate-technologies-hyderabad-chennai-bengaluru-0-to-5-years-251226008895",
-    "source": "naukri",
-    "company": "Movate Technologies",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-25T09:15:34.434131+00:00",
-    "status": "queued"
   }
 ]
