@@ -277,6 +277,7 @@
     "company": "Mettsenia Solutions",
     "location": "Bengaluru(Kanakpura Road)",
     "queued_at": "2026-12-25T05:15:28.113655+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
