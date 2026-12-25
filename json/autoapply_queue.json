@@ -270,16 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "251226010697",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-joyson-safety-systems-chennai-1-to-2-years-251226010697",
-    "source": "naukri",
-    "company": "Joyson Safety Systems",
-    "location": "Chennai(Chengalpattu)",
-    "queued_at": "2026-12-25T11:15:10.823390+00:00",
-    "status": "queued"
-  },
-  {
     "job_id": "291126001781",
     "title": "Firmware Engineer Smart Metering & Cellular IoT",
     "url": "https://www.naukri.com/job-listings-firmware-engineer-smart-metering-cellular-iot-mettsenia-solutions-bengaluru-0-to-2-years-291126001781",
@@ -287,6 +277,7 @@
     "company": "Mettsenia Solutions",
     "location": "Bengaluru(Kanakpura Road)",
     "queued_at": "2026-12-25T11:15:10.823390+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
