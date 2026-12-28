@@ -268,15 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "291226000117",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-uniabroadly-india-0-to-1-years-291226000117",
-    "source": "naukri",
-    "company": "Uniabroadly",
-    "location": "India",
-    "queued_at": "2026-12-28T21:21:50.296228+00:00",
-    "status": "queued"
   }
 ]
