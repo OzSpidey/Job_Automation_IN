@@ -1,27 +1,5 @@
 [
   {
-    "job_id": "241126016236",
-    "title": "Software Engineer ( Fresher)",
-    "url": "https://www.naukri.com/job-listings-software-engineer-fresher-tvm-infotech-chennai-0-to-1-years-241126016236",
-    "source": "naukri",
-    "company": "TVM Infotech Private Limited",
-    "location": "Chennai",
-    "queued_at": "2026-12-28T07:15:08.261931+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "181226026500",
-    "title": "AI Engineer - Fresher",
-    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-tvm-infotech-chennai-0-to-1-years-181226026500",
-    "source": "naukri",
-    "company": "TVM Infotech Private Limited",
-    "location": "Chennai(Pallikaranai)",
-    "queued_at": "2026-12-28T07:15:08.261931+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -299,7 +277,8 @@
     "company": "IT Hardware and Networking",
     "location": "Navi Mumbai, Pune, Mumbai (All Areas)(Airoli)",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226012418",
@@ -309,7 +288,8 @@
     "company": "Delhii Test House Global Llp",
     "location": "New Delhi(Azadpur)",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903266",
@@ -319,7 +299,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903253",
@@ -329,7 +310,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226904378",
@@ -339,7 +321,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903896",
@@ -349,7 +332,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903393",
@@ -359,7 +343,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903895",
@@ -369,7 +354,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903448",
@@ -379,7 +365,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903928",
@@ -389,7 +376,8 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "281226903251",
@@ -399,6 +387,7 @@
     "company": "Accenture",
     "location": "Bengaluru",
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
