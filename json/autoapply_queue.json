@@ -268,35 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "281226004003",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-281226004003",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Hyderabad, Chennai, Bengaluru",
-    "queued_at": "2026-12-28T05:15:02.193667+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226002843",
-    "title": "Software Engineer, developer / Programmer, 2026 graduate Can apply",
-    "url": "https://www.naukri.com/job-listings-software-engineer-developer-programmer-2026-graduate-can-apply-creative-hands-hr-thane-navi-mumbai-mumbai-all-areas-0-to-5-years-281226002843",
-    "source": "naukri",
-    "company": "Creative Hands HR",
-    "location": "Thane, Navi Mumbai, Mumbai (All Areas)",
-    "queued_at": "2026-12-28T05:15:02.193667+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226001102",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-281226001102",
-    "source": "naukri",
-    "company": "Google",
-    "location": "Delhi / NCR",
-    "queued_at": "2026-12-28T05:15:02.193667+00:00",
-    "status": "queued"
   }
 ]
