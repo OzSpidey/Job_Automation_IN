@@ -290,5 +290,125 @@
     "queued_at": "2026-12-28T07:15:08.261931+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "281226009386",
+    "title": "AIML Cloud Developer",
+    "url": "https://www.naukri.com/job-listings-aiml-cloud-developer-scout-incorporation-noida-gurugram-delhi-ncr-1-to-5-years-281226009386",
+    "source": "naukri",
+    "company": "Scout Incorporation",
+    "location": "Hybrid - Noida, Gurugram, Delhi / NCR",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226904378",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226904378",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903928",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903928",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903896",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903896",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903895",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903895",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903448",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903448",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903393",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903393",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903266",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903266",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903253",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903253",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903251",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903251",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903238",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903238",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903205",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903205",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T09:15:11.847190+00:00",
+    "status": "queued"
   }
 ]
