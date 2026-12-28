@@ -389,5 +389,85 @@
     "queued_at": "2026-12-28T11:14:58.973090+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "281226500119",
+    "title": "Proving Engineer",
+    "url": "https://www.naukri.com/job-listings-proving-engineer-tvs-motor-company-hosur-1-to-3-years-281226500119",
+    "source": "naukri",
+    "company": "TVS Motor",
+    "location": "Hosur",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226500105",
+    "title": "Engineering Professional",
+    "url": "https://www.naukri.com/job-listings-engineering-professional-eih-limited-gurugram-0-to-1-years-281226500105",
+    "source": "naukri",
+    "company": "East India Hotels (EIH)",
+    "location": "Gurugram",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "131026041633",
+    "title": "Engineer Trainee / Technician Trainee",
+    "url": "https://www.naukri.com/job-listings-engineer-trainee-technician-trainee-aqua-group-coimbatore-0-to-2-years-131026041633",
+    "source": "naukri",
+    "company": "Aqua Group",
+    "location": "Coimbatore(Chettipalayam +2)",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "041226014399",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-lumax-industries-pune-1-to-4-years-041226014399",
+    "source": "naukri",
+    "company": "Lumax Industries",
+    "location": "Pune(Bhosari +1)",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226500956",
+    "title": "NEWcourse developer",
+    "url": "https://www.naukri.com/job-listings-course-developer-indian-legal-solution-patna-1-to-4-years-281226500956",
+    "source": "naukri",
+    "company": "Indian Legal Solution",
+    "location": "Patna",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "281226903238",
+    "title": "Custom Software Engineer",
+    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903238",
+    "source": "naukri",
+    "company": "Accenture",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "241126016236",
+    "title": "Software Engineer ( Fresher)",
+    "url": "https://www.naukri.com/job-listings-software-engineer-fresher-tvm-infotech-chennai-0-to-1-years-241126016236",
+    "source": "naukri",
+    "company": "TVM Infotech Private Limited",
+    "location": "Chennai",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "181226026500",
+    "title": "AI Engineer - Fresher",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-tvm-infotech-chennai-0-to-1-years-181226026500",
+    "source": "naukri",
+    "company": "TVM Infotech Private Limited",
+    "location": "Chennai(Pallikaranai)",
+    "queued_at": "2026-12-28T13:15:19.164183+00:00",
+    "status": "queued"
   }
 ]
