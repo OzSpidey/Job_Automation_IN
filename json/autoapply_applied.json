@@ -13684,5 +13684,27 @@
     "status": "applied",
     "attempts": 1,
     "applied_at": "2026-12-28T13:16:11.350967+00:00"
+  },
+  {
+    "job_id": "281226020554",
+    "title": "AI Software Developer",
+    "url": "https://www.naukri.com/job-listings-ai-software-developer-ravirajsinh-dhirajsinh-parmar-rajkot-0-to-3-years-281226020554",
+    "source": "naukri",
+    "company": "Ravirajsinh Dhirajsinh Parmar",
+    "location": "Rajkot",
+    "queued_at": "2026-12-28T15:14:56.648030+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-28T15:16:53.202372+00:00"
+  },
+  {
+    "job_id": "281226020588",
+    "title": "Engineers & Technicians",
+    "url": "https://www.naukri.com/job-listings-engineers-technicians-rayhawks-technology-vijayawada-visakhapatnam-hyderabad-0-to-2-years-281226020588",
+    "source": "naukri",
+    "company": "Rayhawks Technology",
+    "location": "Vijayawada, Visakhapatnam, Hyderabad",
+    "queued_at": "2026-12-28T15:14:56.648030+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-28T15:17:42.592440+00:00"
   }
 ]

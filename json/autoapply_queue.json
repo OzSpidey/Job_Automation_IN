@@ -270,17 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "281226012418",
-    "title": "Analyst For Microbiological and Instrument Section",
-    "url": "https://www.naukri.com/job-listings-analyst-for-microbiological-and-instrument-section-delhii-test-house-global-llp-new-delhi-0-to-5-years-281226012418",
-    "source": "naukri",
-    "company": "Delhii Test House Global Llp",
-    "location": "New Delhi(Azadpur)",
-    "queued_at": "2026-12-28T11:14:58.973090+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "131026041633",
     "title": "Engineer Trainee / Technician Trainee",
     "url": "https://www.naukri.com/job-listings-engineer-trainee-technician-trainee-aqua-group-coimbatore-0-to-2-years-131026041633",
@@ -289,7 +278,7 @@
     "location": "Coimbatore(Chettipalayam +2)",
     "queued_at": "2026-12-28T13:15:19.164183+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "041226014399",
@@ -300,7 +289,7 @@
     "location": "Pune(Bhosari +1)",
     "queued_at": "2026-12-28T13:15:19.164183+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "241126016236",
@@ -311,7 +300,7 @@
     "location": "Chennai",
     "queued_at": "2026-12-28T13:15:19.164183+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "181226026500",
@@ -322,286 +311,6 @@
     "location": "Chennai(Pallikaranai)",
     "queued_at": "2026-12-28T13:15:19.164183+00:00",
     "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "281226503039",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-cisco-bengaluru-1-to-4-years-281226503039",
-    "source": "naukri",
-    "company": "Cisco",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226504127",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-21k-school-mindreflex-technologies-private-limited-bengaluru-1-to-2-years-281226504127",
-    "source": "naukri",
-    "company": "21K Schoolmindreflex Technologies",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226020554",
-    "title": "AI Software Developer",
-    "url": "https://www.naukri.com/job-listings-ai-software-developer-ravirajsinh-dhirajsinh-parmar-rajkot-0-to-3-years-281226020554",
-    "source": "naukri",
-    "company": "Ravirajsinh Dhirajsinh Parmar",
-    "location": "Rajkot",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226501832",
-    "title": "Site Reliability Engineer",
-    "url": "https://www.naukri.com/job-listings-site-reliability-engineer-apple-india-pvt-ltd-bengaluru-1-to-2-years-281226501832",
-    "source": "naukri",
-    "company": "Apple",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226503933",
-    "title": "Full-Stack Developer",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-apistride-kozhikode-1-to-3-years-281226503933",
-    "source": "naukri",
-    "company": "Apistride",
-    "location": "Kozhikode",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226503978",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-signimus-indore-0-to-3-years-281226503978",
-    "source": "naukri",
-    "company": "Signimus",
-    "location": "Indore",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226503564",
-    "title": "DeOps Engineer",
-    "url": "https://www.naukri.com/job-listings-deops-engineer-digiwagon-technologies-ahmedabad-1-to-2-years-281226503564",
-    "source": "naukri",
-    "company": "Digiwagon",
-    "location": "Ahmedabad",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226503404",
-    "title": "Creo Illustrator Engineer",
-    "url": "https://www.naukri.com/job-listings-creo-illustrator-engineer-speed-engineering-solutions-pvt-ltd-pune-1-to-2-years-281226503404",
-    "source": "naukri",
-    "company": "Speed Engineering Solutions",
-    "location": "Pune",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502591",
-    "title": "Data Engineers (Fresher)",
-    "url": "https://www.naukri.com/job-listings-data-engineers-fresher-blumetra-solutions-india-private-limited-hyderabad-0-to-1-years-281226502591",
-    "source": "naukri",
-    "company": "Blumetra Solutions India",
-    "location": "Hyderabad",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502084",
-    "title": "Mechatronics Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-mechatronics-engineering-professional-sona-college-of-technology-salem-1-to-4-years-281226502084",
-    "source": "naukri",
-    "company": "Sona College Of Technology",
-    "location": "Salem",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502083",
-    "title": "Mechanical Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-mechanical-engineering-professional-sona-college-of-technology-salem-1-to-5-years-281226502083",
-    "source": "naukri",
-    "company": "Sona College Of Technology",
-    "location": "Salem",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502078",
-    "title": "Electrical and Electronics Engineering & Allied Professional",
-    "url": "https://www.naukri.com/job-listings-electrical-and-electronics-engineering-allied-professional-sona-college-of-technology-salem-1-to-4-years-281226502078",
-    "source": "naukri",
-    "company": "Sona College Of Technology",
-    "location": "Salem",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226020588",
-    "title": "Engineers & Technicians",
-    "url": "https://www.naukri.com/job-listings-engineers-technicians-rayhawks-technology-vijayawada-visakhapatnam-hyderabad-0-to-2-years-281226020588",
-    "source": "naukri",
-    "company": "Rayhawks Technology",
-    "location": "Vijayawada, Visakhapatnam, Hyderabad",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226504053",
-    "title": "DRF Developer",
-    "url": "https://www.naukri.com/job-listings-drf-developer-signimus-indore-1-to-3-years-281226504053",
-    "source": "naukri",
-    "company": "Signimus",
-    "location": "Indore",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502951",
-    "title": "One Identity Manager Developer",
-    "url": "https://www.naukri.com/job-listings-one-identity-manager-developer-mygreathost-global-systems-pune-1-to-3-years-281226502951",
-    "source": "naukri",
-    "company": "Mygreathost Global Systems",
-    "location": "Pune",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226502346",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-dhl-bengaluru-1-to-4-years-281226502346",
-    "source": "naukri",
-    "company": "DHL Supply Chain",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226500119",
-    "title": "Proving Engineer",
-    "url": "https://www.naukri.com/job-listings-proving-engineer-tvs-motor-company-hosur-1-to-3-years-281226500119",
-    "source": "naukri",
-    "company": "TVS Motor",
-    "location": "Hosur",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226500105",
-    "title": "Engineering Professional",
-    "url": "https://www.naukri.com/job-listings-engineering-professional-eih-limited-gurugram-0-to-1-years-281226500105",
-    "source": "naukri",
-    "company": "East India Hotels (EIH)",
-    "location": "Gurugram",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226500956",
-    "title": "course developer",
-    "url": "https://www.naukri.com/job-listings-course-developer-indian-legal-solution-patna-1-to-4-years-281226500956",
-    "source": "naukri",
-    "company": "Indian Legal Solution",
-    "location": "Patna",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903266",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903266",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903253",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903253",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226904378",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226904378",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903896",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903896",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903393",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903393",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903895",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903895",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903448",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903448",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903928",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903928",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "281226903251",
-    "title": "Custom Software Engineer",
-    "url": "https://www.naukri.com/job-listings-custom-software-engineer-accenture-solutions-pvt-ltd-bengaluru-0-to-1-years-281226903251",
-    "source": "naukri",
-    "company": "Accenture",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-28T15:14:56.648030+00:00",
-    "status": "queued"
+    "attempts": 2
   }
 ]
