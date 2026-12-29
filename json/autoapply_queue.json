@@ -279,5 +279,25 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "291226007106",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-bvg-india-pune-1-to-2-years-291226007106",
+    "source": "naukri",
+    "company": "BVG India",
+    "location": "Pune(Kothrud)",
+    "queued_at": "2026-12-29T05:15:07.985294+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "291226010033",
+    "title": "Finance Expert - Core Finance or Quantitative Finance & Trading System",
+    "url": "https://www.naukri.com/job-listings-finance-expert-core-finance-or-quantitative-finance-trading-system-destinare-services-india-1-to-6-years-291226010033",
+    "source": "naukri",
+    "company": "Destinare services",
+    "location": "Remote",
+    "queued_at": "2026-12-29T05:15:07.985294+00:00",
+    "status": "queued"
   }
 ]
