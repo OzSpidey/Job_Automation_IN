@@ -1,27 +1,5 @@
 [
   {
-    "job_id": "291226011105",
-    "title": "Hiring For KYB Analyst / Salary Upto 6.5LPA!",
-    "url": "https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6-5lpa-rivera-manpower-services-bengaluru-1-to-6-years-291226011105",
-    "source": "naukri",
-    "company": "Rivera Manpower Services",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-29T07:15:00.077214+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226016967",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
-    "source": "naukri",
-    "company": "Ignitefortune Tech",
-    "location": "Remote",
-    "queued_at": "2026-12-29T09:15:16.997920+00:00",
-    "status": "queued",
-    "attempts": 1
-  },
-  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -292,6 +270,17 @@
     "status": "queued"
   },
   {
+    "job_id": "291226016967",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
+    "source": "naukri",
+    "company": "Ignitefortune Tech",
+    "location": "Remote",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
     "job_id": "291226018469",
     "title": "Software Developer",
     "url": "https://www.naukri.com/job-listings-software-developer-techbuddies-it-services-pvt-ltd-noida-0-to-3-years-291226018469",
@@ -299,7 +288,8 @@
     "company": "Techbuddies IT Services Pvt Ltd",
     "location": "Noida(Sector 64)",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "291226018378",
@@ -309,17 +299,8 @@
     "company": "Virinchi Technologies",
     "location": "",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226018229",
-    "title": "Software Tester and Software Developer Career Gap Candidates",
-    "url": "https://www.naukri.com/job-listings-software-tester-and-software-developer-career-gap-candidates-independent-recruitment-consultant-freelancer-chennai-0-to-5-years-291226018229",
-    "source": "naukri",
-    "company": "Independent Recruitment Consultant (freelancer)",
-    "location": "Chennai",
-    "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "291226016725",
@@ -329,17 +310,8 @@
     "company": "Nxtwave Disruptive Technologies",
     "location": "Noida",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226500140",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-steel-authority-of-india-limited-sail-bhilai-steel-plant-bhilai-0-to-5-years-291226500140",
-    "source": "naukri",
-    "company": "Steel Authority Of India Ltd",
-    "location": "Bhilai",
-    "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "291226007106",
@@ -349,6 +321,7 @@
     "company": "BVG India",
     "location": "Pune(Kothrud)",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
