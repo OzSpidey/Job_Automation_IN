@@ -13717,5 +13717,28 @@
     "queued_at": "2026-12-28T21:21:50.296228+00:00",
     "status": "applied",
     "applied_at": "2026-12-28T21:22:44.867832+00:00"
+  },
+  {
+    "job_id": "291226006850",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-291226006850",
+    "source": "naukri",
+    "company": "Google",
+    "location": "Delhi / NCR",
+    "queued_at": "2026-12-29T03:15:32.183356+00:00",
+    "status": "applied",
+    "attempts": 1,
+    "applied_at": "2026-12-29T05:16:40.588315+00:00"
+  },
+  {
+    "job_id": "291226010033",
+    "title": "Finance Expert - Core Finance or Quantitative Finance & Trading System",
+    "url": "https://www.naukri.com/job-listings-finance-expert-core-finance-or-quantitative-finance-trading-system-destinare-services-india-1-to-6-years-291226010033",
+    "source": "naukri",
+    "company": "Destinare services",
+    "location": "Remote",
+    "queued_at": "2026-12-29T05:15:07.985294+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-29T05:17:01.674203+00:00"
   }
 ]
