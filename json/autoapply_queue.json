@@ -270,61 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "291226026037",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-core-digital-branches-information-technologies-noida-0-to-2-years-291226026037",
-    "source": "naukri",
-    "company": "Core Digital Branches Information Technologies",
-    "location": "Noida(Sector 63)",
-    "queued_at": "2026-12-29T17:15:25.205776+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226016725",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-noida-0-to-1-years-291226016725",
-    "source": "naukri",
-    "company": "Nxtwave Disruptive Technologies",
-    "location": "Noida",
-    "queued_at": "2026-12-29T17:15:25.205776+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226007106",
-    "title": "Software Engineer",
-    "url": "https://www.naukri.com/job-listings-software-engineer-bvg-india-pune-1-to-2-years-291226007106",
-    "source": "naukri",
-    "company": "BVG India",
-    "location": "Pune(Kothrud)",
-    "queued_at": "2026-12-29T17:15:25.205776+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226018469",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-techbuddies-it-services-pvt-ltd-noida-0-to-3-years-291226018469",
-    "source": "naukri",
-    "company": "Techbuddies IT Services Pvt Ltd",
-    "location": "Noida(Sector 64)",
-    "queued_at": "2026-12-29T17:15:25.205776+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226018378",
-    "title": "Walk-in || Site Working Engineers with Diploma or B.Tech - Hyderabad",
-    "url": "https://www.naukri.com/job-listings-site-working-engineers-with-diploma-or-b-tech-hyderabad-virinchi-technologies-hyderabad-0-to-5-years-291226018378",
-    "source": "naukri",
-    "company": "Virinchi Technologies",
-    "location": "",
-    "queued_at": "2026-12-29T17:15:25.205776+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "291226026711",
     "title": "Full Stack Developer Frontend Focus",
     "url": "https://www.naukri.com/job-listings-full-stack-developer-frontend-focus-bhadauria-ecommerce-delhi-ncr-1-to-3-years-291226026711",
@@ -333,6 +278,6 @@
     "location": "Remote",
     "queued_at": "2026-12-29T19:15:42.064814+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
