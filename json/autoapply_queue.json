@@ -270,28 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "291226025451",
-    "title": "Analyst-Fulfilment",
-    "url": "https://www.naukri.com/job-listings-analyst-fulfilment-sakon-pune-1-to-3-years-291226025451",
-    "source": "naukri",
-    "company": "Sakon",
-    "location": "Hybrid - Pune",
-    "queued_at": "2026-12-29T15:15:14.499713+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226016967",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
-    "source": "naukri",
-    "company": "Ignitefortune Tech",
-    "location": "Remote",
-    "queued_at": "2026-12-29T15:15:14.499713+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "291226026037",
     "title": "Developer",
     "url": "https://www.naukri.com/job-listings-developer-core-digital-branches-information-technologies-noida-0-to-2-years-291226026037",
@@ -300,7 +278,7 @@
     "location": "Noida(Sector 63)",
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226016725",
@@ -311,7 +289,7 @@
     "location": "Noida",
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226007106",
@@ -322,7 +300,7 @@
     "location": "Pune(Kothrud)",
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226018469",
@@ -333,7 +311,7 @@
     "location": "Noida(Sector 64)",
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226018378",
@@ -344,7 +322,7 @@
     "location": "",
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226026711",
@@ -354,6 +332,7 @@
     "company": "Bhadauria Ecommerce",
     "location": "Remote",
     "queued_at": "2026-12-29T19:15:42.064814+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
