@@ -277,6 +277,7 @@
     "company": "Google",
     "location": "Delhi / NCR",
     "queued_at": "2026-12-29T03:15:32.183356+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
