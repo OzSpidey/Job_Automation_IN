@@ -1,5 +1,60 @@
 [
   {
+    "job_id": "291226023118",
+    "title": "Fullstack Software Developer",
+    "url": "https://www.naukri.com/job-listings-fullstack-software-developer-infosys-pune-chennai-bengaluru-1-to-2-years-291226023118",
+    "source": "naukri",
+    "company": "Infosys",
+    "location": "Pune, Chennai, Bengaluru",
+    "queued_at": "2026-12-29T13:15:11.158936+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "291226023598",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-truecopy-credentials-pune-0-to-3-years-291226023598",
+    "source": "naukri",
+    "company": "Truecopy Credentials",
+    "location": "Pune",
+    "queued_at": "2026-12-29T13:15:11.158936+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "291226011105",
+    "title": "Hiring For KYB Analyst / Salary Upto 6.5LPA!",
+    "url": "https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6-5lpa-rivera-manpower-services-bengaluru-1-to-6-years-291226011105",
+    "source": "naukri",
+    "company": "Rivera Manpower Services",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-29T13:15:11.158936+00:00",
+    "status": "queued",
+    "attempts": 2
+  },
+  {
+    "job_id": "291226025451",
+    "title": "Analyst-Fulfilment",
+    "url": "https://www.naukri.com/job-listings-analyst-fulfilment-sakon-pune-1-to-3-years-291226025451",
+    "source": "naukri",
+    "company": "Sakon",
+    "location": "Hybrid - Pune",
+    "queued_at": "2026-12-29T15:15:14.499713+00:00",
+    "status": "queued",
+    "attempts": 1
+  },
+  {
+    "job_id": "291226016967",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
+    "source": "naukri",
+    "company": "Ignitefortune Tech",
+    "location": "Remote",
+    "queued_at": "2026-12-29T15:15:14.499713+00:00",
+    "status": "queued",
+    "attempts": 1
+  },
+  {
     "job_id": "CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA==_V2",
     "title": "Software Engineer II",
     "url": "https://www.google.com/about/careers/applications/signin?jobId=CiUAL2FckcVB8nkEOzmp8k-9jVr4vyFM5mYZdix0-7A0F0tga_56EjsA1Ny_i949RSgAh3vAcXs1eXuGjR-khQnPGS2ELq2oQD6rfjq04h8ye6aQageKQOkSDe6o5fOCdeoirA%3D%3D_V2&loc=IN&title=Software+Engineer+II",
@@ -268,60 +323,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "291226023118",
-    "title": "Fullstack Software Developer",
-    "url": "https://www.naukri.com/job-listings-fullstack-software-developer-infosys-pune-chennai-bengaluru-1-to-2-years-291226023118",
-    "source": "naukri",
-    "company": "Infosys",
-    "location": "Pune, Chennai, Bengaluru",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226023598",
-    "title": "Analyst",
-    "url": "https://www.naukri.com/job-listings-analyst-truecopy-credentials-pune-0-to-3-years-291226023598",
-    "source": "naukri",
-    "company": "Truecopy Credentials",
-    "location": "Pune",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226011105",
-    "title": "Hiring For KYB Analyst / Salary Upto 6.5LPA!",
-    "url": "https://www.naukri.com/job-listings-hiring-for-kyb-analyst-salary-upto-6-5lpa-rivera-manpower-services-bengaluru-1-to-6-years-291226011105",
-    "source": "naukri",
-    "company": "Rivera Manpower Services",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
-    "job_id": "291226025451",
-    "title": "Analyst-Fulfilment",
-    "url": "https://www.naukri.com/job-listings-analyst-fulfilment-sakon-pune-1-to-3-years-291226025451",
-    "source": "naukri",
-    "company": "Sakon",
-    "location": "Hybrid - Pune",
-    "queued_at": "2026-12-29T15:15:14.499713+00:00",
-    "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "291226016967",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
-    "source": "naukri",
-    "company": "Ignitefortune Tech",
-    "location": "Remote",
-    "queued_at": "2026-12-29T15:15:14.499713+00:00",
-    "status": "queued",
-    "attempts": 1
   }
 ]
