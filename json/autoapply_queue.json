@@ -270,17 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "291226016967",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
-    "source": "naukri",
-    "company": "Ignitefortune Tech",
-    "location": "Remote",
-    "queued_at": "2026-12-29T09:15:16.997920+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "291226018469",
     "title": "Software Developer",
     "url": "https://www.naukri.com/job-listings-software-developer-techbuddies-it-services-pvt-ltd-noida-0-to-3-years-291226018469",
@@ -289,7 +278,7 @@
     "location": "Noida(Sector 64)",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226018378",
@@ -300,7 +289,7 @@
     "location": "",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226016725",
@@ -311,7 +300,7 @@
     "location": "Noida",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "291226007106",
@@ -322,47 +311,7 @@
     "location": "Pune(Kothrud)",
     "queued_at": "2026-12-29T11:15:07.580492+00:00",
     "status": "queued",
-    "attempts": 1
-  },
-  {
-    "job_id": "291226502145",
-    "title": "Research Engineer/Full Stack Developer",
-    "url": "https://www.naukri.com/job-listings-research-engineer-full-stack-developer-bert-labs-bengaluru-0-to-1-years-291226502145",
-    "source": "naukri",
-    "company": "Bert Labs",
-    "location": "Bengaluru",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226502386",
-    "title": "Java Developer",
-    "url": "https://www.naukri.com/job-listings-java-developer-analects-technologies-pvt-ltd-pune-0-to-1-years-291226502386",
-    "source": "naukri",
-    "company": "Grazign",
-    "location": "Pune",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226501524",
-    "title": "Python Developer",
-    "url": "https://www.naukri.com/job-listings-python-developer-clover-infotech-pvt-ltd-mumbai-hyderabad-new-delhi-pune-chennai-gurugram-bengaluru-0-to-5-years-291226501524",
-    "source": "naukri",
-    "company": "Clover Infotech",
-    "location": "Mumbai, Hyderabad, New Delhi, Pune, Chennai, Gurugram, Bengaluru",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226501939",
-    "title": "Belapur - (Corporate) - Executive-Python Developer",
-    "url": "https://www.naukri.com/job-listings-belapur-corporate-executive-python-developer-securens-systems-pvt-ltd-mumbai-navi-mumbai-1-to-4-years-291226501939",
-    "source": "naukri",
-    "company": "Securens Systems",
-    "location": "Mumbai, Navi Mumbai",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
+    "attempts": 2
   },
   {
     "job_id": "291226023118",
@@ -372,37 +321,8 @@
     "company": "Infosys",
     "location": "Pune, Chennai, Bengaluru",
     "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226502670",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-iflowtech-solutions-private-limited-kolkata-1-to-4-years-291226502670",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Kolkata",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226502157",
-    "title": "Engineer",
-    "url": "https://www.naukri.com/job-listings-engineer-sujan-industries-mumbai-vasai-1-to-4-years-291226502157",
-    "source": "naukri",
-    "company": "Sujan Industries",
-    "location": "Mumbai, Vasai",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226501981",
-    "title": "Developer",
-    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-pune-1-to-5-years-291226501981",
-    "source": "naukri",
-    "company": "Iflowtech Solutions",
-    "location": "Pune",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "291226023598",
@@ -412,17 +332,8 @@
     "company": "Truecopy Credentials",
     "location": "Pune",
     "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
-  },
-  {
-    "job_id": "291226500140",
-    "title": "Software Developer",
-    "url": "https://www.naukri.com/job-listings-software-developer-steel-authority-of-india-limited-sail-bhilai-steel-plant-bhilai-0-to-5-years-291226500140",
-    "source": "naukri",
-    "company": "Steel Authority Of India Ltd",
-    "location": "Bhilai",
-    "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "291226011105",
@@ -432,6 +343,7 @@
     "company": "Rivera Manpower Services",
     "location": "Bengaluru",
     "queued_at": "2026-12-29T13:15:11.158936+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
