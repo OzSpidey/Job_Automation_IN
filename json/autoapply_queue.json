@@ -345,5 +345,15 @@
     "queued_at": "2026-12-29T17:15:25.205776+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "291226026711",
+    "title": "Full Stack Developer Frontend Focus",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-frontend-focus-bhadauria-ecommerce-delhi-ncr-1-to-3-years-291226026711",
+    "source": "naukri",
+    "company": "Bhadauria Ecommerce",
+    "location": "Remote",
+    "queued_at": "2026-12-29T19:15:42.064814+00:00",
+    "status": "queued"
   }
 ]
