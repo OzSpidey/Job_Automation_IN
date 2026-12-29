@@ -13773,5 +13773,27 @@
     "queued_at": "2026-12-29T07:15:00.077214+00:00",
     "status": "applied",
     "applied_at": "2026-12-29T07:16:29.588233+00:00"
+  },
+  {
+    "job_id": "291226016054",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-talent-infotech-solutions-pune-bengaluru-delhi-ncr-1-to-6-years-291226016054",
+    "source": "naukri",
+    "company": "Talent Infotech Solutions",
+    "location": "Pune, Bengaluru, Delhi / NCR",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-29T09:16:43.160503+00:00"
+  },
+  {
+    "job_id": "291226014219",
+    "title": "GXP Engineer",
+    "url": "https://www.naukri.com/job-listings-gxp-engineer-nexera-people-solutions-bengaluru-0-to-5-years-291226014219",
+    "source": "naukri",
+    "company": "Nexera People Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-29T09:17:04.007761+00:00"
   }
 ]
