@@ -290,5 +290,45 @@
     "queued_at": "2026-12-29T07:15:00.077214+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "291226016054",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-talent-infotech-solutions-pune-bengaluru-delhi-ncr-1-to-6-years-291226016054",
+    "source": "naukri",
+    "company": "Talent Infotech Solutions",
+    "location": "Pune, Bengaluru, Delhi / NCR",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "291226016967",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-ignitefortune-tech-chennai-0-to-1-years-291226016967",
+    "source": "naukri",
+    "company": "Ignitefortune Tech",
+    "location": "Remote",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "291226014219",
+    "title": "GXP Engineer",
+    "url": "https://www.naukri.com/job-listings-gxp-engineer-nexera-people-solutions-bengaluru-0-to-5-years-291226014219",
+    "source": "naukri",
+    "company": "Nexera People Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "291226500140",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-steel-authority-of-india-limited-sail-bhilai-steel-plant-bhilai-0-to-5-years-291226500140",
+    "source": "naukri",
+    "company": "Steel Authority Of India Ltd",
+    "location": "Bhilai",
+    "queued_at": "2026-12-29T09:15:16.997920+00:00",
+    "status": "queued"
   }
 ]
