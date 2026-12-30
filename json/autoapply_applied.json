@@ -13839,5 +13839,75 @@
     "queued_at": "2026-12-30T05:15:32.230743+00:00",
     "status": "applied",
     "applied_at": "2026-12-30T05:16:19.351284+00:00"
+  },
+  {
+    "job_id": "301226011051",
+    "title": "AI Engineer Fresher",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-prolifics-corporation-shillong-0-to-1-years-301226011051",
+    "source": "naukri",
+    "company": "Prolifics Corporation",
+    "location": "Shillong",
+    "queued_at": "2026-12-30T07:15:11.035222+00:00",
+    "status": "applied",
+    "attempts": 2,
+    "applied_at": "2026-12-30T11:16:35.880279+00:00"
+  },
+  {
+    "job_id": "301226013934",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-sag-infotech-jaipur-1-to-4-years-301226013934",
+    "source": "naukri",
+    "company": "SAG Infotech",
+    "location": "Jaipur",
+    "queued_at": "2026-12-30T09:15:09.173541+00:00",
+    "status": "applied",
+    "attempts": 1,
+    "applied_at": "2026-12-30T11:16:45.742036+00:00"
+  },
+  {
+    "job_id": "301226015046",
+    "title": "Instrumental Engineer",
+    "url": "https://www.naukri.com/job-listings-instrumental-engineer-vijai-electricals-hyderabad-0-to-1-years-301226015046",
+    "source": "naukri",
+    "company": "Vijai Electricals",
+    "location": "Hyderabad(Rudraram)",
+    "queued_at": "2026-12-30T09:15:09.173541+00:00",
+    "status": "applied",
+    "attempts": 1,
+    "applied_at": "2026-12-30T11:16:55.335750+00:00"
+  },
+  {
+    "job_id": "301226014568",
+    "title": "PCMM Engineer",
+    "url": "https://www.naukri.com/job-listings-pcmm-engineer-unique-measurement-service-hosur-coimbatore-bengaluru-0-to-1-years-301226014568",
+    "source": "naukri",
+    "company": "Unique Measurement Service",
+    "location": "Hosur, Coimbatore, Bengaluru",
+    "queued_at": "2026-12-30T09:15:09.173541+00:00",
+    "status": "applied",
+    "attempts": 1,
+    "applied_at": "2026-12-30T11:17:05.214635+00:00"
+  },
+  {
+    "job_id": "301226018808",
+    "title": "Desktop Support Engineer - Fresher",
+    "url": "https://www.naukri.com/job-listings-desktop-support-engineer-fresher-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-301226018808",
+    "source": "naukri",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "location": "Chennai",
+    "queued_at": "2026-12-30T11:15:27.034818+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-30T11:17:53.635392+00:00"
+  },
+  {
+    "job_id": "301226018564",
+    "title": "L1 Support Engineer - Fresher",
+    "url": "https://www.naukri.com/job-listings-l1-support-engineer-fresher-independent-recruitment-consultant-freelancer-chennai-0-to-1-years-301226018564",
+    "source": "naukri",
+    "company": "Independent Recruitment Consultant (freelancer)",
+    "location": "Chennai",
+    "queued_at": "2026-12-30T11:15:27.034818+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-30T11:18:07.915687+00:00"
   }
 ]
