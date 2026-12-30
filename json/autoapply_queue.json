@@ -278,7 +278,7 @@
     "location": "Remote",
     "queued_at": "2026-12-30T07:15:11.035222+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "301226011051",
@@ -289,7 +289,7 @@
     "location": "Shillong",
     "queued_at": "2026-12-30T07:15:11.035222+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "301226013934",
@@ -299,7 +299,8 @@
     "company": "SAG Infotech",
     "location": "Jaipur",
     "queued_at": "2026-12-30T09:15:09.173541+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "301226015046",
@@ -309,7 +310,8 @@
     "company": "Vijai Electricals",
     "location": "Hyderabad(Rudraram)",
     "queued_at": "2026-12-30T09:15:09.173541+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "301226014568",
@@ -319,7 +321,8 @@
     "company": "Unique Measurement Service",
     "location": "Hosur, Coimbatore, Bengaluru",
     "queued_at": "2026-12-30T09:15:09.173541+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "301226013956",
@@ -329,6 +332,7 @@
     "company": "Ehrs Hercolleagues",
     "location": "Hybrid - Delhi / NCR",
     "queued_at": "2026-12-30T09:15:09.173541+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
