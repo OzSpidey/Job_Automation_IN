@@ -13828,5 +13828,16 @@
     "queued_at": "2026-12-30T03:15:09.379349+00:00",
     "status": "applied",
     "applied_at": "2026-12-30T03:16:02.783601+00:00"
+  },
+  {
+    "job_id": "301226008075",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-info-edge-delhi-ncr-0-to-2-years-301226008075",
+    "source": "naukri",
+    "company": "Google",
+    "location": "Delhi / NCR",
+    "queued_at": "2026-12-30T05:15:32.230743+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-30T05:16:19.351284+00:00"
   }
 ]
