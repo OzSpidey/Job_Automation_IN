@@ -277,7 +277,8 @@
     "company": "Gokul Infocare",
     "location": "Remote",
     "queued_at": "2026-12-30T07:15:11.035222+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   },
   {
     "job_id": "301226011051",
@@ -287,6 +288,7 @@
     "company": "Prolifics Corporation",
     "location": "Shillong",
     "queued_at": "2026-12-30T07:15:11.035222+00:00",
-    "status": "queued"
+    "status": "queued",
+    "attempts": 1
   }
 ]
