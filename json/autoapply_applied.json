@@ -13909,5 +13909,27 @@
     "queued_at": "2026-12-30T11:15:27.034818+00:00",
     "status": "applied",
     "applied_at": "2026-12-30T11:18:07.915687+00:00"
+  },
+  {
+    "job_id": "301226026543",
+    "title": "Software Developer",
+    "url": "https://www.naukri.com/job-listings-software-developer-freelancer-self-employed-canada-1-to-6-years-301226026543",
+    "source": "naukri",
+    "company": "Freelancer/self-employed",
+    "location": "Canada",
+    "queued_at": "2026-12-30T13:15:12.056847+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-30T13:16:32.628196+00:00"
+  },
+  {
+    "job_id": "301226024927",
+    "title": "Analyst /sn Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-sn-analyst-ehrs-hercolleagues-bengaluru-1-to-6-years-301226024927",
+    "source": "naukri",
+    "company": "Ehrs Hercolleagues",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-30T13:15:12.056847+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-30T13:16:54.397265+00:00"
   }
 ]
