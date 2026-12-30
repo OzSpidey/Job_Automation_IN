@@ -268,16 +268,5 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
-  },
-  {
-    "job_id": "301226018743",
-    "title": "Full Stack Developer WordPress / Shopify",
-    "url": "https://www.naukri.com/job-listings-full-stack-developer-wordpress-shopify-xpert-services-noida-1-to-3-years-301226018743",
-    "source": "naukri",
-    "company": "Xpert Services",
-    "location": "Noida(Sector 10)",
-    "queued_at": "2026-12-30T17:15:20.133299+00:00",
-    "status": "queued",
-    "attempts": 2
   }
 ]
