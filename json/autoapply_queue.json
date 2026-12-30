@@ -268,5 +268,25 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "301226009886",
+    "title": "Junior Web Developer - AI & Python - WFH",
+    "url": "https://www.naukri.com/job-listings-junior-web-developer-ai-python-wfh-gokul-infocare-bengaluru-0-to-5-years-301226009886",
+    "source": "naukri",
+    "company": "Gokul Infocare",
+    "location": "Remote",
+    "queued_at": "2026-12-30T07:15:11.035222+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "301226011051",
+    "title": "AI Engineer Fresher",
+    "url": "https://www.naukri.com/job-listings-ai-engineer-fresher-prolifics-corporation-shillong-0-to-1-years-301226011051",
+    "source": "naukri",
+    "company": "Prolifics Corporation",
+    "location": "Shillong",
+    "queued_at": "2026-12-30T07:15:11.035222+00:00",
+    "status": "queued"
   }
 ]
