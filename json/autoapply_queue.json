@@ -312,5 +312,275 @@
     "queued_at": "2026-12-31T13:15:04.333280+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "311226502895",
+    "title": "Software Engineer : AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-apple-india-pvt-ltd-bengaluru-1-to-6-years-311226502895",
+    "source": "naukri",
+    "company": "Apple",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226502894",
+    "title": "Software Engineer : AI",
+    "url": "https://www.naukri.com/job-listings-software-engineer-ai-apple-india-pvt-ltd-hyderabad-1-to-6-years-311226502894",
+    "source": "naukri",
+    "company": "Apple",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226505240",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-practice-by-number-kolkata-0-to-4-years-311226505240",
+    "source": "naukri",
+    "company": "Practice By Numbers",
+    "location": "Kolkata",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504135",
+    "title": "Software Developers",
+    "url": "https://www.naukri.com/job-listings-software-developers-oshin-infotech-services-private-limited-new-delhi-0-to-3-years-311226504135",
+    "source": "naukri",
+    "company": "Oshin Infotech Services",
+    "location": "New Delhi",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503586",
+    "title": "Junior Application Support & Site Reliability Engineer",
+    "url": "https://www.naukri.com/job-listings-junior-application-support-site-reliability-engineer-apple-india-pvt-ltd-bengaluru-1-to-2-years-311226503586",
+    "source": "naukri",
+    "company": "Apple",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503977",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-guru-kashi-university-mohali-1-to-2-years-311226503977",
+    "source": "naukri",
+    "company": "Guru Kashi University",
+    "location": "Mohali",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504505",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-311226504505",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504503",
+    "title": "Python Developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-311226504503",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504506",
+    "title": "Senior Embedded C++ Developer",
+    "url": "https://www.naukri.com/job-listings-senior-embedded-c-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-311226504506",
+    "source": "naukri",
+    "company": "Knowledgesprint Technologies",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504436",
+    "title": "Agentic QA Engineer - Fresher",
+    "url": "https://www.naukri.com/job-listings-agentic-qa-engineer-fresher-ysquare-technology-chennai-0-to-1-years-311226504436",
+    "source": "naukri",
+    "company": "Ysquare Technology",
+    "location": "Chennai",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226502196",
+    "title": "AI Engineering Professional",
+    "url": "https://www.naukri.com/job-listings-ai-engineering-professional-techextensor-hybrid-0-to-1-years-311226502196",
+    "source": "naukri",
+    "company": "Techextensor",
+    "location": "Hybrid - Hybrid",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226501601",
+    "title": "Engineer",
+    "url": "https://www.naukri.com/job-listings-engineer-sujan-industries-vasai-1-to-4-years-311226501601",
+    "source": "naukri",
+    "company": "Sujan Industries",
+    "location": "Vasai",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226920183",
+    "title": "Analyst/ Consultant",
+    "url": "https://www.naukri.com/job-listings-analyst-consultant-innergize-solutions-pvt-ltd-mumbai-worli-1-to-2-years-311226920183",
+    "source": "naukri",
+    "company": "Innergize Solutions",
+    "location": "Mumbai, Worli",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226919198",
+    "title": "Venture Analyst",
+    "url": "https://www.naukri.com/job-listings-venture-analyst-bolstart-pune-1-to-2-years-311226919198",
+    "source": "naukri",
+    "company": "Bolstart",
+    "location": "Pune",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226918645",
+    "title": "OMI Developer",
+    "url": "https://www.naukri.com/job-listings-omi-developer-forward-eye-technologies-pune-1-to-4-years-311226918645",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226504099",
+    "title": "Analyst Contact Centre",
+    "url": "https://www.naukri.com/job-listings-analyst-contact-centre-finthrive-gurugram-1-to-6-years-311226504099",
+    "source": "naukri",
+    "company": "Finthrive",
+    "location": "Gurugram",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503799",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-bengaluru-1-to-5-years-311226503799",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503776",
+    "title": "Developers",
+    "url": "https://www.naukri.com/job-listings-developers-renew-coder-bathinda-1-to-3-years-311226503776",
+    "source": "naukri",
+    "company": "Renew Coder",
+    "location": "Bathinda",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226918353",
+    "title": "Dell One Identity Developer",
+    "url": "https://www.naukri.com/job-listings-dell-one-identity-developer-forward-eye-technologies-pune-1-to-3-years-311226918353",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503796",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-gurugram-1-to-4-years-311226503796",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Gurugram",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503794",
+    "title": "Analyst",
+    "url": "https://www.naukri.com/job-listings-analyst-iflowtech-solutions-private-limited-chennai-1-to-4-years-311226503794",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Chennai",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503101",
+    "title": "Developer",
+    "url": "https://www.naukri.com/job-listings-developer-iflowtech-solutions-private-limited-warangal-hyderabad-nizamabad-1-to-5-years-311226503101",
+    "source": "naukri",
+    "company": "Iflowtech Solutions",
+    "location": "Warangal, Hyderabad, Nizamabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226503605",
+    "title": "Performance Engineer I",
+    "url": "https://www.naukri.com/job-listings-performance-engineer-i-dp-world-hyderabad-1-to-4-years-311226503605",
+    "source": "naukri",
+    "company": "DP World",
+    "location": "Hyderabad",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226501363",
+    "title": "Software Engineer, New Grad",
+    "url": "https://www.naukri.com/job-listings-software-engineer-new-grad-stripe-bengaluru-0-to-2-years-311226501363",
+    "source": "naukri",
+    "company": "Stripe",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226500875",
+    "title": "E&A Engineer",
+    "url": "https://www.naukri.com/job-listings-e-a-engineer-nestle-ponda-1-to-3-years-311226500875",
+    "source": "naukri",
+    "company": "Nestle",
+    "location": "Ponda",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226500692",
+    "title": "E&A Engineer",
+    "url": "https://www.naukri.com/job-listings-e-a-engineer-nestle-sanand-1-to-3-years-311226500692",
+    "source": "naukri",
+    "company": "Nestle",
+    "location": "Sanand",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226013505",
+    "title": "VAPT Analyst",
+    "url": "https://www.naukri.com/job-listings-vapt-analyst-mouri-tech-mumbai-all-areas-1-to-2-years-311226013505",
+    "source": "naukri",
+    "company": "Mouri Tech",
+    "location": "Mumbai (All Areas)",
+    "queued_at": "2026-12-31T15:15:09.891654+00:00",
+    "status": "queued"
   }
 ]
