@@ -268,5 +268,15 @@
     "level": "Early",
     "queued_at": "2026-12-01T17:01:33.305857+00:00",
     "status": "queued"
+  },
+  {
+    "job_id": "311226008148",
+    "title": "C++ Developer",
+    "url": "https://www.naukri.com/job-listings-c-developer-pratiti-technologies-pune-1-to-6-years-311226008148",
+    "source": "naukri",
+    "company": "Pratiti Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-31T05:15:12.655757+00:00",
+    "status": "queued"
   }
 ]
