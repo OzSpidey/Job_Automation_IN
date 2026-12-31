@@ -270,17 +270,6 @@
     "status": "queued"
   },
   {
-    "job_id": "311226013505",
-    "title": "VAPT Analyst",
-    "url": "https://www.naukri.com/job-listings-vapt-analyst-mouri-tech-mumbai-all-areas-1-to-2-years-311226013505",
-    "source": "naukri",
-    "company": "Mouri Tech",
-    "location": "Mumbai (All Areas)",
-    "queued_at": "2026-12-31T15:15:09.891654+00:00",
-    "status": "queued",
-    "attempts": 2
-  },
-  {
     "job_id": "311226008148",
     "title": "C++ Developer",
     "url": "https://www.naukri.com/job-listings-c-developer-pratiti-technologies-pune-1-to-6-years-311226008148",
@@ -289,7 +278,7 @@
     "location": "Pune",
     "queued_at": "2026-12-31T17:15:11.949570+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "311226017963",
@@ -300,7 +289,7 @@
     "location": "Sriperumbudur, Sri City, Chennai(T Nagar)",
     "queued_at": "2026-12-31T17:15:11.949570+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   },
   {
     "job_id": "311226016022",
@@ -311,6 +300,6 @@
     "location": "Coimbatore(Race Course )",
     "queued_at": "2026-12-31T17:15:11.949570+00:00",
     "status": "queued",
-    "attempts": 1
+    "attempts": 2
   }
 ]
