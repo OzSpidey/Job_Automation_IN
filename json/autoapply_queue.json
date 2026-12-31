@@ -301,5 +301,65 @@
     "queued_at": "2026-12-31T07:15:31.884828+00:00",
     "status": "queued",
     "attempts": 1
+  },
+  {
+    "job_id": "311226013526",
+    "title": "Software Engineer",
+    "url": "https://www.naukri.com/job-listings-software-engineer-krazy-bee-services-bengaluru-1-to-3-years-311226013526",
+    "source": "naukri",
+    "company": "Krazy Bee Services",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226501363",
+    "title": "Software Engineer, New Grad",
+    "url": "https://www.naukri.com/job-listings-software-engineer-new-grad-stripe-bengaluru-0-to-2-years-311226501363",
+    "source": "naukri",
+    "company": "Stripe",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226913882",
+    "title": "Coastal Engineer",
+    "url": "https://www.naukri.com/job-listings-coastal-engineer-aecom-india-private-limited-gurugram-1-to-6-years-311226913882",
+    "source": "naukri",
+    "company": "AECOM",
+    "location": "Gurugram",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226500875",
+    "title": "E&A Engineer",
+    "url": "https://www.naukri.com/job-listings-e-a-engineer-nestle-ponda-1-to-3-years-311226500875",
+    "source": "naukri",
+    "company": "Nestle",
+    "location": "Ponda",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226500692",
+    "title": "E&A Engineer",
+    "url": "https://www.naukri.com/job-listings-e-a-engineer-nestle-sanand-1-to-3-years-311226500692",
+    "source": "naukri",
+    "company": "Nestle",
+    "location": "Sanand",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
+  },
+  {
+    "job_id": "311226013505",
+    "title": "VAPT Analyst",
+    "url": "https://www.naukri.com/job-listings-vapt-analyst-mouri-tech-mumbai-all-areas-1-to-2-years-311226013505",
+    "source": "naukri",
+    "company": "Mouri Tech",
+    "location": "Mumbai (All Areas)",
+    "queued_at": "2026-12-31T09:15:04.300684+00:00",
+    "status": "queued"
   }
 ]
