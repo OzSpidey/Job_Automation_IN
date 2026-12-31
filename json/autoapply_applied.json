@@ -13975,5 +13975,71 @@
     "queued_at": "2026-12-31T11:15:32.596501+00:00",
     "status": "applied",
     "applied_at": "2026-12-31T11:17:41.735035+00:00"
+  },
+  {
+    "job_id": "311226917586",
+    "title": "Backend Developer",
+    "url": "https://www.naukri.com/job-listings-backend-developer-forward-eye-technologies-pune-0-to-2-years-311226917586",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Pune",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:17:22.486994+00:00"
+  },
+  {
+    "job_id": "311226917767",
+    "title": "Full Stack Developer",
+    "url": "https://www.naukri.com/job-listings-full-stack-developer-forward-eye-technologies-visakhapatnam-1-to-3-years-311226917767",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Visakhapatnam",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:17:36.890602+00:00"
+  },
+  {
+    "job_id": "311226916686",
+    "title": "Java Developer",
+    "url": "https://www.naukri.com/job-listings-java-developer-indian-mesh-pvt-ltd-mohali-zirakpur-1-to-2-years-311226916686",
+    "source": "naukri",
+    "company": "Indian Mesh",
+    "location": "Mohali, Zirakpur",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:17:46.708416+00:00"
+  },
+  {
+    "job_id": "311226917533",
+    "title": "Python developer",
+    "url": "https://www.naukri.com/job-listings-python-developer-srs-infoway-bengaluru-1-to-6-years-311226917533",
+    "source": "naukri",
+    "company": "SRS Infoway",
+    "location": "Bengaluru",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:18:05.355132+00:00"
+  },
+  {
+    "job_id": "311226917655",
+    "title": "OMI Developer",
+    "url": "https://www.naukri.com/job-listings-omi-developer-forward-eye-technologies-noida-1-to-4-years-311226917655",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Noida",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:18:42.505855+00:00"
+  },
+  {
+    "job_id": "311226917607",
+    "title": "Dell One Identity Developer",
+    "url": "https://www.naukri.com/job-listings-dell-one-identity-developer-forward-eye-technologies-noida-1-to-3-years-311226917607",
+    "source": "naukri",
+    "company": "Forward Eye Technologies",
+    "location": "Noida",
+    "queued_at": "2026-12-31T13:15:04.333280+00:00",
+    "status": "applied",
+    "applied_at": "2026-12-31T13:19:05.499381+00:00"
   }
 ]
